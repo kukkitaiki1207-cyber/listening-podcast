@@ -1,0 +1,142 @@
+name: Publish listening podcast
+
+on:
+  push:
+    branches: [main]
+    paths: ["lessons/**", "listening/**", ".github/workflows/publish.yml"]
+  schedule:
+    # 予備の実行（6:20 JST）。音声がまだない教材が残っていれば作り直し、なければ何もしない
+    - cron: "20 21 * * *"
+  workflow_dispatch:
+    inputs:
+      remake:
+        description: "音声を作り直す回の番号（例 0007）。空なら、まだ音声がない回だけ作る"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    outputs:
+      skip: ${{ steps.plan.outputs.skip }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Decide which lessons need audio
+        id: plan
+        env:
+          REMAKE: ${{ inputs.remake }}
+        run: |
+          mkdir -p out
+          : > out/todo.txt
+          for f in lessons/*.json; do
+            n=$(basename "$f" .json)
+            if [ "$n" = "$REMAKE" ] || ! jq -e --arg t "no-$n" 'any(.[]; .tag == $t)' data/episodes.json > /dev/null; then
+              echo "$n" >> out/todo.txt
+            fi
+          done
+          echo "音声を作る回: $(tr '\n' ' ' < out/todo.txt)"
+          [ -s out/todo.txt ] && echo "make=yes" >> "$GITHUB_OUTPUT"
+          if [ ! -s out/todo.txt ] && [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "skip=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.plan.outputs.skip != 'yes'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+        if: steps.plan.outputs.skip != 'yes'
+
+      - uses: actions/cache@v4
+        if: steps.plan.outputs.make == 'yes'
+        with:
+          path: models
+          key: kokoro-${{ hashFiles('listening/config.py') }}
+          restore-keys: kokoro-
+
+      - name: Make audio
+        if: steps.plan.outputs.make == 'yes'
+        run: |
+          while read -r n; do
+            python -m listening.lesson "lessons/$n.json"
+            python -m listening.audio "lessons/$n.json" --out out
+          done < out/todo.txt
+
+      - name: Upload MP3 to GitHub Releases
+        if: steps.plan.outputs.make == 'yes'
+        run: |
+          while read -r n; do
+            tag="no-$n"
+            title=$(jq -r .title "out/$tag.json")
+            if gh release view "$tag" > /dev/null 2>&1; then
+              gh release upload "$tag" "out/$tag.mp3" --clobber
+            else
+              gh release create "$tag" "out/$tag.mp3" --title "$title" --notes "$(jq -r .summary "out/$tag.json")" --latest=false
+            fi
+          done < out/todo.txt
+
+      - name: Build feed and question pages
+        if: steps.plan.outputs.skip != 'yes'
+        run: |
+          python -m listening.feed --site site $([ -s out/todo.txt ] && sed 's#.*#out/no-&.json#' out/todo.txt | sed '1s/^/--add /')
+
+      - name: Collect MP3 files for GitHub Pages
+        if: steps.plan.outputs.skip != 'yes'
+        run: |
+          mkdir -p site/audio
+          jq -r '.[] | select(.has_audio) | .tag' data/episodes.json | while read -r tag; do
+            if [ -f "out/$tag.mp3" ]; then
+              cp "out/$tag.mp3" site/audio/
+            else
+              gh release download "$tag" --pattern "$tag.mp3" --dir site/audio
+            fi
+          done
+          ls -la site/audio
+          du -sh site
+
+      - name: Commit episode list
+        if: steps.plan.outputs.make == 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/episodes.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish $(tr '\n' ' ' < out/todo.txt)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.plan.outputs.skip != 'yes'
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.skip != 'yes'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
