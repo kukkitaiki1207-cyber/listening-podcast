@@ -1,0 +1,1166 @@
+{
+ "no": 2,
+ "date": "2026-12-31",
+ "level": 3,
+ "title": "寒い客室と展示会の準備",
+ "focus": "言いかえを聞き取る力をねらいます。設問の動詞と名詞を先に読み、本文では別の言葉で出てくると考えて待つのがこつです。途中で人数や金額が変わる話では、最後に決まったほうを選びます。",
+ "part2": [
+  {
+   "q": "Who's in charge of ordering office supplies?",
+   "choices": [
+    "In the bottom drawer.",
+    "Mr. Delgado in purchasing.",
+    "About fifty dollars a box."
+   ],
+   "answer": "B",
+   "type": "W",
+   "voices": [
+    "us_m2",
+    "uk_w1"
+   ],
+   "ja": "事務用品の注文は誰が担当していますか。/ 購買部のデルガドさんです。",
+   "why": "Who に人の名前で答えたBが正解。in charge of は「〜を担当して」。Aは場所、Cは値段の答えです。"
+  },
+  {
+   "q": "Isn't the shuttle bus supposed to be here by now?",
+   "choices": [
+    "It's running a few minutes late.",
+    "I suppose we could buy one.",
+    "At the airport gift shop."
+   ],
+   "answer": "A",
+   "type": "Y",
+   "voices": [
+    "us_w2",
+    "uk_m1"
+   ],
+   "ja": "シャトルバスはもう来ているはずではないですか。/ 数分遅れています。",
+   "why": "否定疑問文は「もう来ているはずか」と読みかえます。Yes / No を省いて、来ていない理由を答えたAが自然です。Bは supposed と suppose の音のひっかけです。"
+  },
+  {
+   "q": "How did you learn about this job opening?",
+   "choices": [
+    "A former coworker told me about it.",
+    "It opens at nine thirty.",
+    "I'm learning a lot, thank you."
+   ],
+   "answer": "A",
+   "type": "W",
+   "voices": [
+    "uk_m2",
+    "us_w2"
+   ],
+   "ja": "この求人をどうやって知りましたか。/ 以前の同僚が教えてくれました。",
+   "why": "How did you learn about は、知ったきっかけを聞く表現です。Bは opening と opens、Cは learn と learning のひっかけです。"
+  },
+  {
+   "q": "The air conditioner in my office is making a strange noise.",
+   "choices": [
+    "The office is on the fifth floor.",
+    "I'll have someone from maintenance take a look.",
+    "It was a nice choice."
+   ],
+   "answer": "B",
+   "type": "T",
+   "voices": [
+    "uk_w2",
+    "us_m3"
+   ],
+   "ja": "私のオフィスのエアコンから変な音がします。/ 保守の担当者に見てもらいます。",
+   "why": "困りごとには、解決の行動を伝える返事が自然です。have + 人 + 動詞の原形は「人に〜してもらう」。Aは office の繰り返し、Cは noise と choice の音のひっかけです。"
+  },
+  {
+   "q": "Can you join us for lunch at the new Thai place?",
+   "choices": [
+    "He joined us in March.",
+    "I have a client arriving at noon.",
+    "A table by the window."
+   ],
+   "answer": "B",
+   "type": "I",
+   "voices": [
+    "us_m1",
+    "uk_w2"
+   ],
+   "ja": "新しいタイ料理店での昼食に、一緒に行けますか。/ 正午にお客様が来るんです。",
+   "why": "正午に来客があると伝えて、遠回しに断っています。Aは join の繰り返しで、He が誰か分かりません。Cは店で席を頼むときの言葉です。"
+  },
+  {
+   "q": "Why don't we move the meeting to the larger conference room?",
+   "choices": [
+    "Because it was too long.",
+    "The movers came on Tuesday.",
+    "Good idea. I'll see if it's available."
+   ],
+   "answer": "C",
+   "type": "R",
+   "voices": [
+    "uk_w1",
+    "us_m2"
+   ],
+   "ja": "会議を大きいほうの会議室に移しませんか。/ いいですね。空いているか確かめます。",
+   "why": "Why don't we は理由の質問ではなく「〜しませんか」という提案です。Aは理由を聞かれたと思わせるひっかけ、Bは move と movers のひっかけです。"
+  },
+  {
+   "q": "Which of these logos do you prefer for the packaging?",
+   "choices": [
+    "The package arrived yesterday.",
+    "Yes, I refer to it often.",
+    "The one with the green leaf."
+   ],
+   "answer": "C",
+   "type": "W",
+   "voices": [
+    "us_w2",
+    "us_m3"
+   ],
+   "ja": "包装には、このロゴのうちどれがいいですか。/ 緑の葉が付いたものです。",
+   "why": "Which への答えは The one ... の形がよく正解になります。Aは packaging と package、Bは prefer と refer の音のひっかけです。"
+  },
+  {
+   "q": "Where can I get a copy of the safety manual?",
+   "choices": [
+    "Everyone's getting one at the orientation.",
+    "Yes, it's perfectly safe.",
+    "Two cups of coffee, please."
+   ],
+   "answer": "A",
+   "type": "I",
+   "voices": [
+    "us_m3",
+    "uk_w1"
+   ],
+   "ja": "安全マニュアルはどこでもらえますか。/ 説明会で全員に配られます。",
+   "why": "場所を直接答えず、説明会でもらえるので今探さなくてよいと伝えています。Bは safety と safe、Cは copy と coffee の音のひっかけです。"
+  },
+  {
+   "q": "When will the renovations to the lobby be finished?",
+   "choices": [
+    "Not until the end of March.",
+    "Through the main lobby.",
+    "A very modern design."
+   ],
+   "answer": "A",
+   "type": "W",
+   "voices": [
+    "uk_w2",
+    "us_m1"
+   ],
+   "ja": "ロビーの改装はいつ終わりますか。/ 3月末までは終わりません。",
+   "why": "Not until ... は「〜まで終わらない」、つまり「〜になってやっと終わる」という時の答えです。Bは lobby の繰り返し、Cは改装から連想させるひっかけです。"
+  },
+  {
+   "q": "Have the invitations to the awards dinner been mailed out?",
+   "choices": [
+    "He won an award for sales.",
+    "The dinner was delicious.",
+    "Yes, first thing this morning."
+   ],
+   "answer": "C",
+   "type": "Y",
+   "voices": [
+    "us_m1",
+    "us_w2"
+   ],
+   "ja": "表彰式の夕食会の招待状は発送しましたか。/ はい、今朝いちばんに。",
+   "why": "first thing this morning は「今朝いちばんに」。Aは awards と award、Bは dinner の繰り返しで、発送したかどうかに答えていません。"
+  },
+  {
+   "q": "I heard the downtown branch is going to close.",
+   "choices": [
+    "Really? I thought it was doing well.",
+    "It's close to the station.",
+    "Some branches fell in the storm."
+   ],
+   "answer": "A",
+   "type": "T",
+   "voices": [
+    "uk_m1",
+    "us_w2"
+   ],
+   "ja": "中心街の支店が閉まるそうです。/ 本当ですか。うまくいっていると思っていました。",
+   "why": "知らせを聞いて驚くAが自然です。Bは「近い」の意味の close、Cは「枝」の意味の branches を使ったひっかけです。"
+  },
+  {
+   "q": "Would you rather present first or after the break?",
+   "choices": [
+    "The present is on your desk.",
+    "Yes, it broke last night.",
+    "I'd like to get it over with."
+   ],
+   "answer": "C",
+   "type": "R",
+   "voices": [
+    "us_m2",
+    "uk_w2"
+   ],
+   "ja": "発表は最初がいいですか、それとも休憩のあとがいいですか。/ 早く終わらせてしまいたいです。",
+   "why": "get it over with は「早く済ませてしまう」。first という語を使わずに、最初を選んでいます。Aは「贈り物」の present、Bは break と broke のひっかけです。"
+  },
+  {
+   "q": "Do you know if the Henderson report is ready for review?",
+   "choices": [
+    "The view is lovely from here.",
+    "At Henderson Street Station.",
+    "Naomi said she needs one more day."
+   ],
+   "answer": "C",
+   "type": "I",
+   "voices": [
+    "us_w2",
+    "uk_m2"
+   ],
+   "ja": "ヘンダーソン社の報告書は、もう確認できる状態ですか。/ ナオミさんが、あと1日必要だと言っていました。",
+   "why": "「あと1日必要」と伝えて、まだできていないことを示しています。Aは review と view、Bは Henderson の繰り返しのひっかけです。"
+  },
+  {
+   "q": "What's the fastest way to the convention center from here?",
+   "choices": [
+    "It lasts about two hours.",
+    "You'd better take the subway at this hour.",
+    "It's a three-day convention."
+   ],
+   "answer": "B",
+   "type": "W",
+   "voices": [
+    "us_m3",
+    "uk_w1"
+   ],
+   "ja": "ここから会議場へ行くいちばん早い方法は何ですか。/ この時間なら地下鉄がいいですよ。",
+   "why": "fastest way(いちばん早い行き方)に、乗り物で答えたBが正解。Aは fastest と lasts、Cは convention の繰り返しのひっかけです。"
+  }
+ ],
+ "part3": [
+  {
+   "intro": "conversation",
+   "lines": [
+    [
+     "uk_m2",
+     "Hello. I checked into room 514 about an hour ago, and I can't get the heater to work. It's freezing in there."
+    ],
+    [
+     "us_w2",
+     "I'm terribly sorry, sir. Our technician is on another floor right now, and it may be a while before he can get to you. Would you like to move to a different room?"
+    ],
+    [
+     "uk_m2",
+     "I'd appreciate that. But I have a video call with a client at four."
+    ],
+    [
+     "us_w2",
+     "That's only twenty minutes from now. Why don't you use our business lounge for the call? It's quiet, and there's no charge for guests."
+    ],
+    [
+     "uk_m2",
+     "That's a big help. Should I bring down my suitcase?"
+    ],
+    [
+     "us_w2",
+     "There's no need. We'll take it to your new room while you're on the phone."
+    ]
+   ],
+   "ja": "男性:こんにちは。1時間ほど前に514号室に入ったのですが、暖房が動きません。部屋がとても寒いんです。女性:大変申し訳ございません。技術者は今ほかの階にいて、伺うまでしばらくかかりそうです。別のお部屋に移られますか。男性:助かります。ただ、4時に顧客とビデオ通話があるんです。女性:あと20分しかありませんね。通話にはビジネスラウンジをお使いになってはいかがですか。静かですし、ご宿泊の方は無料です。男性:とても助かります。スーツケースは持って下りたほうがいいですか。女性:その必要はありません。お電話の間に、新しいお部屋へお運びします。",
+   "questions": [
+    {
+     "q": "Where most likely are the speakers?",
+     "choices": [
+      "At a furniture store",
+      "At an apartment building",
+      "At a hotel",
+      "At an airport"
+     ],
+     "answer": "C",
+     "type": "G",
+     "ja": "話し手はどこにいると考えられますか。/ ホテル。",
+     "key": "I checked into room 514 about an hour ago, and I can't get the heater to work.",
+     "why": "checked into room 514 で、ホテルの客だと分かります。suitcase は出てきますが、空港(D)の話ではありません。"
+    },
+    {
+     "q": "What problem does the man mention?",
+     "choices": [
+      "A room is noisy.",
+      "Some luggage is missing.",
+      "A heater is not working.",
+      "A reservation was lost."
+     ],
+     "answer": "C",
+     "type": "D",
+     "ja": "男性はどんな問題を伝えていますか。/ 暖房が動かない。",
+     "key": "I can't get the heater to work.",
+     "why": "can't get ... to work は「〜を動かせない」。It's freezing もヒントです。スーツケースは話に出ますが、なくなってはいません(B)。"
+    },
+    {
+     "q": "What does the woman suggest the man do?",
+     "choices": [
+      "Speak with a technician",
+      "Make a call from a lounge",
+      "Carry a suitcase upstairs",
+      "Meet a client in the lobby"
+     ],
+     "answer": "B",
+     "type": "N",
+     "ja": "女性は男性に何をするよう勧めていますか。/ ラウンジで通話をする。",
+     "key": "Why don't you use our business lounge for the call?",
+     "why": "Why don't you ...? は提案の合図です。client とは電話で話すので、ロビーで会う(D)わけではありません。荷物はスタッフが運びます(C)。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation",
+   "lines": [
+    [
+     "us_m3",
+     "Elena, how are the preparations for the trade show in Frankfurt coming along?"
+    ],
+    [
+     "uk_w1",
+     "Pretty well. Our booth is reserved, and the display panels were shipped yesterday. The brochures are the only thing left."
+    ],
+    [
+     "us_m3",
+     "About those brochures. I just noticed that our logo on page three is in the old color. Is it too late to fix it?"
+    ],
+    [
+     "uk_w1",
+     "They don't start printing until tomorrow morning."
+    ],
+    [
+     "us_m3",
+     "Oh, good. Then I'll send you the right image within the hour."
+    ],
+    [
+     "uk_w1",
+     "Thanks. And could you have someone in marketing check the other pages this afternoon? I don't want any more surprises."
+    ],
+    [
+     "us_m3",
+     "Sure. I'll ask Victor. He's very careful about details."
+    ]
+   ],
+   "ja": "男性:エレナさん、フランクフルトの展示会の準備はどうですか。女性:順調です。ブースは予約済みで、展示パネルは昨日発送しました。残っているのはパンフレットだけです。男性:そのパンフレットのことですが、3ページのロゴが古い色になっているのに気づいたんです。直すにはもう遅いですか。女性:印刷が始まるのは明日の朝です。男性:よかった。では、1時間以内に正しい画像を送ります。女性:ありがとうございます。それと、マーケティング部の誰かに、今日の午後ほかのページも確認してもらえますか。これ以上予想外のことは避けたいので。男性:分かりました。ビクターさんに頼みます。細かいところまでとても注意深い人ですから。",
+   "questions": [
+    {
+     "q": "What are the speakers preparing for?",
+     "choices": [
+      "A staff workshop",
+      "A trade show",
+      "An office move",
+      "A company anniversary"
+     ],
+     "answer": "B",
+     "type": "G",
+     "ja": "話し手は何の準備をしていますか。/ 展示会。",
+     "key": "Elena, how are the preparations for the trade show in Frankfurt coming along?",
+     "why": "最初の発言の preparations for のあとが答えです。booth、display panels、brochures も展示会の言葉です。"
+    },
+    {
+     "q": "What does the woman mean when she says, \"They don't start printing until tomorrow morning\"?",
+     "choices": [
+      "A printer is not reliable.",
+      "An event will be postponed.",
+      "There is still time to make a change.",
+      "She is unhappy with a schedule."
+     ],
+     "answer": "C",
+     "type": "M",
+     "ja": "「印刷が始まるのは明日の朝です」と言うとき、女性は何を意味していますか。/ まだ変更する時間がある。",
+     "key": "Is it too late to fix it?",
+     "why": "直前の「直すにはもう遅いですか」への返事です。印刷がまだなら直せる、という意味になります。男性の Oh, good. も手がかりです。"
+    },
+    {
+     "q": "What does the woman ask the man to do?",
+     "choices": [
+      "Reserve a booth",
+      "Arrange for some pages to be reviewed",
+      "Ship some display panels",
+      "Choose a new color for a logo"
+     ],
+     "answer": "B",
+     "type": "N",
+     "ja": "女性は男性に何を頼んでいますか。/ ページを確認してもらうよう手配する。",
+     "key": "And could you have someone in marketing check the other pages this afternoon?",
+     "why": "could you が依頼の合図。have someone check(誰かに確認してもらう)を arrange for ... to be reviewed と言いかえています。AとCはもう済んでいます。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation with three speakers",
+   "lines": [
+    [
+     "uk_w2",
+     "Thanks for coming to look at our courtyard. Our employees would love to eat lunch out here, but as you can see, it's just bare ground."
+    ],
+    [
+     "us_m1",
+     "It has a lot of potential. We could plant some shade trees along this wall and put a stone path down the middle."
+    ],
+    [
+     "uk_m1",
+     "And roses on both sides. They'd get plenty of sun here."
+    ],
+    [
+     "uk_w2",
+     "That sounds beautiful, but we only have two maintenance workers. I'm worried that a garden like that would take too much time to look after."
+    ],
+    [
+     "uk_m1",
+     "In that case, let's forget the roses. Some bushes hardly need any care."
+    ],
+    [
+     "us_m1",
+     "Raj is right. You'd only have to trim them once a year."
+    ],
+    [
+     "uk_w2",
+     "Perfect. You'll want to take some measurements, so let me unlock the side gate for your truck."
+    ]
+   ],
+   "ja": "女性:中庭を見に来てくださってありがとうございます。社員はここで昼食をとりたがっているのですが、ご覧のとおり、ただの地面なんです。男性1:とても可能性がありますよ。この壁に沿って日陰を作る木を植えて、真ん中に石の道を通せます。男性2:両側にはバラを。ここなら日がよく当たります。女性:すてきですね。でも、管理の担当者は2人しかいません。そういう庭だと、手入れに時間がかかりすぎるのが心配です。男性2:それなら、バラはやめましょう。ほとんど手入れのいらない低木もあります。男性1:ラージの言うとおりです。刈り込みは年に1回で済みます。女性:完璧です。寸法を測りますよね。トラックが入れるように、横の門を開けます。",
+   "questions": [
+    {
+     "q": "Who most likely are the men?",
+     "choices": [
+      "Building inspectors",
+      "Garden designers",
+      "Restaurant owners",
+      "Truck mechanics"
+     ],
+     "answer": "B",
+     "type": "G",
+     "ja": "男性たちは誰だと考えられますか。/ 庭の設計者。",
+     "key": "We could plant some shade trees along this wall and put a stone path down the middle.",
+     "why": "木を植える、石の道を通すという提案から、庭を作る仕事と分かります。lunch だけを聞いてC、truck だけを聞いてDを選ばないようにします。"
+    },
+    {
+     "q": "What is the woman concerned about?",
+     "choices": [
+      "The amount of care required",
+      "The lack of sunlight",
+      "The noise from construction",
+      "The price of some trees"
+     ],
+     "answer": "A",
+     "type": "D",
+     "ja": "女性は何を心配していますか。/ 必要な手入れの量。",
+     "key": "I'm worried that a garden like that would take too much time to look after.",
+     "why": "I'm worried that のあとが答えです。look after(世話をする)を care と言いかえています。日当たりは十分だと言っているのでBは逆です。"
+    },
+    {
+     "q": "What will the woman most likely do next?",
+     "choices": [
+      "Order lunch",
+      "Measure an area",
+      "Open a gate",
+      "Plant some bushes"
+     ],
+     "answer": "C",
+     "type": "N",
+     "ja": "女性は次に何をすると考えられますか。/ 門を開ける。",
+     "key": "You'll want to take some measurements, so let me unlock the side gate for your truck.",
+     "why": "let me ... は、これからする行動の合図です。unlock を open と言いかえています。寸法を測る(B)のは男性たちです。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation and price list",
+   "lines": [
+    [
+     "us_w2",
+     "Hi. I'd like to rent a van for this Friday. I'm taking some overseas clients to see our glass factory in Linwood."
+    ],
+    [
+     "uk_m1",
+     "Certainly. How many people will be in the van?"
+    ],
+    [
+     "us_w2",
+     "It was going to be eight, but two of them have decided to take the train. So there'll be six of us, including me."
+    ],
+    [
+     "uk_m1",
+     "Then I'd recommend this one. It has exactly the number of seats you need, and it's easy to park."
+    ],
+    [
+     "us_w2",
+     "That sounds good. Can I book it now?"
+    ],
+    [
+     "uk_m1",
+     "Of course. I'll just need to see your driver's license."
+    ],
+    [
+     "us_w2",
+     "Oh, I left my wallet in my car. It's parked right outside, so this won't take long."
+    ],
+    [
+     "uk_m1",
+     "No problem. I'll start filling out the form."
+    ]
+   ],
+   "graphic": {
+    "title": "Linwood Road Car Rental",
+    "rows": [
+     [
+      "Vehicle",
+      "Seats"
+     ],
+     [
+      "City Van",
+      "6"
+     ],
+     [
+      "Family Van",
+      "8"
+     ],
+     [
+      "Touring Van",
+      "12"
+     ],
+     [
+      "Minibus",
+      "16"
+     ]
+    ]
+   },
+   "ja": "女性:こんにちは。今週の金曜日にバンを借りたいのですが。海外のお客様を、リンウッドにある当社のガラス工場へお連れするんです。男性:かしこまりました。何人でお乗りになりますか。女性:8人の予定でしたが、そのうち2人は電車で行くことにしたので、私を入れて6人です。男性:それでしたら、こちらがお勧めです。ちょうど必要な数の座席があり、駐車もしやすいです。女性:よさそうですね。今予約できますか。男性:もちろんです。運転免許証を拝見できますか。女性:あ、財布を車に置いてきました。すぐ外に止めてあるので、時間はかかりません。男性:大丈夫です。用紙の記入を始めておきます。",
+   "questions": [
+    {
+     "q": "What does the woman plan to do on Friday?",
+     "choices": [
+      "Travel by train",
+      "Buy a company car",
+      "Take clients to a factory",
+      "Give a sales presentation"
+     ],
+     "answer": "C",
+     "type": "D",
+     "ja": "女性は金曜日に何をする予定ですか。/ 顧客を工場に連れて行く。",
+     "key": "I'm taking some overseas clients to see our glass factory in Linwood.",
+     "why": "Friday のすぐあとの文が答えです。電車で行く(A)のは、客のうちの2人です。"
+    },
+    {
+     "q": "Look at the graphic. Which vehicle does the man recommend?",
+     "choices": [
+      "City Van",
+      "Family Van",
+      "Touring Van",
+      "Minibus"
+     ],
+     "answer": "A",
+     "type": "V",
+     "ja": "図表を見てください。男性はどの車を勧めていますか。/ シティバン。",
+     "key": "So there'll be six of us, including me.",
+     "why": "座席がちょうど必要な数、つまり6席の車を表で探します。最初に聞こえる eight は変更前の人数なので、Bを選ばないようにします。"
+    },
+    {
+     "q": "What will the woman most likely do next?",
+     "choices": [
+      "Go to her car",
+      "Fill out a form",
+      "Call her clients",
+      "Test-drive a van"
+     ],
+     "answer": "A",
+     "type": "F",
+     "ja": "女性は次に何をすると考えられますか。/ 自分の車に行く。",
+     "key": "Oh, I left my wallet in my car.",
+     "why": "免許証を見せるよう言われ、財布が車にあると答えたので、取りに行くと推測できます。用紙の記入(B)をするのは男性です。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation",
+   "lines": [
+    [
+     "uk_w2",
+     "Hi, Julian. It's Nora from Pinecrest Press. I finished reading the second draft of your cookbook last night. The chapter on soups is wonderful."
+    ],
+    [
+     "us_m2",
+     "I'm glad you liked it. I rewrote most of that chapter after I got your comments."
+    ],
+    [
+     "uk_w2",
+     "It really shows. There's just one thing. It's over three hundred pages now, and we were hoping to keep it under two hundred and fifty."
+    ],
+    [
+     "us_m2",
+     "That's a lot to cut. Well, I could take out the desserts. They might work better in a separate book anyway."
+    ],
+    [
+     "uk_w2",
+     "I like that idea. How are the photographs coming along?"
+    ],
+    [
+     "us_m2",
+     "The photographer is coming to my kitchen next Tuesday, so you'll have them by the end of that week."
+    ]
+   ],
+   "ja": "女性:こんにちは、ジュリアンさん。パインクレスト出版のノラです。昨夜、料理本の第2稿を読み終えました。スープの章がすばらしいです。男性:気に入っていただけてうれしいです。ご意見をもらってから、あの章はほとんど書き直しました。女性:よく伝わってきます。ただ、1つだけ。今300ページを超えていて、250ページ未満に収めたいと思っていたんです。男性:だいぶ削ることになりますね。それなら、デザートを外しましょうか。どのみち、別の本にしたほうがいいかもしれません。女性:いい考えですね。写真の進み具合はどうですか。男性:来週の火曜日に写真家がうちの台所に来るので、その週の終わりまでにはお渡しできます。",
+   "questions": [
+    {
+     "q": "Who most likely is the man?",
+     "choices": [
+      "A restaurant manager",
+      "A writer",
+      "A photographer",
+      "A bookstore owner"
+     ],
+     "answer": "B",
+     "type": "G",
+     "ja": "男性は誰だと考えられますか。/ 作家。",
+     "key": "I finished reading the second draft of your cookbook last night.",
+     "why": "draft は「原稿」。your cookbook から、男性が本を書いた人と分かります。写真家(C)は、男性の台所に来る別の人です。"
+    },
+    {
+     "q": "What problem does the woman mention?",
+     "choices": [
+      "A deadline has passed.",
+      "Some recipes are unclear.",
+      "A photo is missing.",
+      "A book is too long."
+     ],
+     "answer": "D",
+     "type": "D",
+     "ja": "女性はどんな問題を伝えていますか。/ 本が長すぎる。",
+     "key": "It's over three hundred pages now, and we were hoping to keep it under two hundred and fifty.",
+     "why": "There's just one thing. は、問題点を切り出す合図です。ページ数の話を too long とまとめています。"
+    },
+    {
+     "q": "What does the man offer to do?",
+     "choices": [
+      "Rewrite a chapter on soups",
+      "Hire another photographer",
+      "Visit the woman's office",
+      "Leave out some recipes"
+     ],
+     "answer": "D",
+     "type": "D",
+     "ja": "男性は何をすると申し出ていますか。/ 一部のレシピを外す。",
+     "key": "Well, I could take out the desserts.",
+     "why": "I could ... は、控えめな申し出です。take out を leave out と言いかえています。スープの章(A)は、もう書き直しが済んでいます。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation",
+   "lines": [
+    [
+     "us_m1",
+     "Hello. I left a gray backpack on the 7:40 train from Kingsbury this morning. Has anyone turned it in?"
+    ],
+    [
+     "uk_w1",
+     "Let me look. We've received three bags so far today. Can you tell me what's inside?"
+    ],
+    [
+     "us_m1",
+     "There's a tablet in a red case and a folder of drawings. I'm supposed to show them to a client at two."
+    ],
+    [
+     "uk_w1",
+     "A red case. Yes, it's here. The cleaning crew found it."
+    ],
+    [
+     "us_m1",
+     "What a relief! How late are you open?"
+    ],
+    [
+     "uk_w1",
+     "Until eight tonight, but the office is closed from noon to one for lunch."
+    ],
+    [
+     "us_m1",
+     "Well, it's eleven thirty now, and I'm only ten minutes away. I'll head over right now."
+    ],
+    [
+     "uk_w1",
+     "All right. Please have some photo identification with you."
+    ]
+   ],
+   "ja": "男性:もしもし。今朝、キングズベリー発7時40分の電車に、灰色のリュックを忘れました。誰か届けてくれていませんか。女性:お調べします。今日はこれまでにかばんが3つ届いています。中に何が入っているか教えていただけますか。男性:赤いケースに入ったタブレットと、図面の入ったフォルダーです。2時に顧客に見せることになっているんです。女性:赤いケースですね。はい、あります。清掃の係が見つけました。男性:ほっとしました。何時まで開いていますか。女性:今夜8時までですが、正午から1時までは昼休みで閉まります。男性:今11時半で、ここから10分しかかかりません。すぐ向かいます。女性:分かりました。写真付きの身分証をお持ちください。",
+   "questions": [
+    {
+     "q": "What did the man leave on a train?",
+     "choices": [
+      "A bag",
+      "A coat",
+      "An umbrella",
+      "A pair of glasses"
+     ],
+     "answer": "A",
+     "type": "D",
+     "ja": "男性は電車に何を忘れましたか。/ かばん。",
+     "key": "I left a gray backpack on the 7:40 train from Kingsbury this morning.",
+     "why": "backpack を bag と言いかえています。turn in は「(落とし物などを)届ける」という意味です。"
+    },
+    {
+     "q": "What will the man most likely do before noon?",
+     "choices": [
+      "Pick up his belongings",
+      "Show some drawings to a client",
+      "Have lunch near a station",
+      "Buy a new tablet"
+     ],
+     "answer": "A",
+     "type": "F",
+     "ja": "男性は正午までに何をすると考えられますか。/ 自分の持ち物を受け取る。",
+     "key": "Well, it's eleven thirty now, and I'm only ten minutes away.",
+     "why": "11時半に10分の距離から向かうので、正午に閉まる前に着きます。顧客に図面を見せる(B)のは2時です。時刻と行動を組にして整理します。"
+    },
+    {
+     "q": "What does the woman tell the man to bring?",
+     "choices": [
+      "A train ticket",
+      "A signed form",
+      "A piece of identification",
+      "A picture of an item"
+     ],
+     "answer": "C",
+     "type": "N",
+     "ja": "女性は男性に何を持ってくるよう言っていますか。/ 身分証。",
+     "key": "Please have some photo identification with you.",
+     "why": "photo identification は「写真付きの身分証」。photo だけを聞いて、品物の写真(D)を選ばないようにします。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation and price list",
+   "lines": [
+    [
+     "uk_m2",
+     "The coffee machine in the break room has stopped working again. That's the third time this month."
+    ],
+    [
+     "us_w2",
+     "I know. I don't think it's worth repairing anymore. Look at this price list. I was thinking of getting the one for $320."
+    ],
+    [
+     "uk_m2",
+     "That would be fine for now. But don't forget, twenty people are moving here from the Weston office in February."
+    ],
+    [
+     "us_w2",
+     "That's true. We'll need something that makes more cups at once. How about the one for $450? Is that within our budget?"
+    ],
+    [
+     "uk_m2",
+     "Yes, we can spend up to five hundred. Let's go with that."
+    ],
+    [
+     "us_w2",
+     "Great. If we order by Friday, the store will set it up for free. I'll take care of it this afternoon."
+    ]
+   ],
+   "graphic": {
+    "title": "Bean Street Coffee Machines",
+    "rows": [
+     [
+      "Model",
+      "Price"
+     ],
+     [
+      "Daily",
+      "$180"
+     ],
+     [
+      "Classic",
+      "$240"
+     ],
+     [
+      "Duo",
+      "$320"
+     ],
+     [
+      "Grande",
+      "$450"
+     ]
+    ]
+   },
+   "ja": "男性:休憩室のコーヒーメーカーがまた動かなくなりました。今月3回目です。女性:そうなんです。もう修理する価値はないと思います。この価格表を見てください。320ドルのものを買おうかと考えていました。男性:今のところはそれで十分でしょう。でも、2月にウェストン支社から20人移ってくるのを忘れないでください。女性:そうでした。一度にもっと多く作れるものが必要ですね。450ドルのものはどうですか。予算内ですか。男性:はい、500ドルまで使えます。それにしましょう。女性:よかった。金曜日までに注文すると、店が無料で設置してくれます。今日の午後、手配しておきます。",
+   "questions": [
+    {
+     "q": "What are the speakers mainly discussing?",
+     "choices": [
+      "Moving to another office",
+      "Planning a welcome party",
+      "Replacing some equipment",
+      "Repairing a break room"
+     ],
+     "answer": "C",
+     "type": "G",
+     "ja": "話し手は主に何について話していますか。/ 機器の買いかえ。",
+     "key": "I don't think it's worth repairing anymore.",
+     "why": "worth repairing は「修理する価値がある」。否定なので、新しく買う話だと分かります。coffee machine を equipment と言いかえています。壊れたのは機械で、休憩室(D)ではありません。"
+    },
+    {
+     "q": "Look at the graphic. Which model will the speakers buy?",
+     "choices": [
+      "Daily",
+      "Classic",
+      "Duo",
+      "Grande"
+     ],
+     "answer": "D",
+     "type": "V",
+     "ja": "図表を見てください。話し手はどの機種を買いますか。/ グランデ。",
+     "key": "How about the one for $450?",
+     "why": "最初の案は320ドルですが、人が増えるので450ドルに変わりました。表で450ドルの機種名を探します。five hundred は予算の上限です。"
+    },
+    {
+     "q": "According to the woman, what will the store offer if an order is placed by Friday?",
+     "choices": [
+      "Free installation",
+      "A discounted price",
+      "A longer warranty",
+      "Some free coffee"
+     ],
+     "answer": "A",
+     "type": "D",
+     "ja": "女性によると、金曜日までに注文すると店は何を提供しますか。/ 無料の設置。",
+     "key": "If we order by Friday, the store will set it up for free.",
+     "why": "set it up を installation と言いかえています。free だけを聞いて、無料のコーヒー(D)を選ばないようにします。"
+    }
+   ]
+  }
+ ],
+ "part4": [
+  {
+   "intro": "telephone message",
+   "lines": [
+    [
+     "us_m3",
+     "Hello, Ms. Laurent. This is Peter Collins from Skyline Travel. I'm calling about your trip to Vancouver next month. Unfortunately, the airline has canceled the direct flight I booked for you, so I've been looking for another way to get you there. One option leaves on Sunday morning, at the same time as your original flight. But it stops in Denver, so you'd get to Vancouver about three hours later than planned. The other is a direct flight on Saturday night. If you choose that one, I'll add an extra night at your hotel. I've just e-mailed you the details of both flights. Please look them over and tell me which one you'd like. I can only hold the seats until noon tomorrow, so I hope to hear from you soon. Thank you."
+    ]
+   ],
+   "ja": "ローランさん、こんにちは。スカイライン旅行のピーター・コリンズです。来月のバンクーバーへのご旅行の件でお電話しました。残念ながら、予約した直行便を航空会社が欠航にしたため、ほかの行き方を探しておりました。1つ目の案は、元の便と同じ時刻に日曜の朝に出発します。ただ、デンバーに止まるので、バンクーバーに着くのは予定より3時間ほど遅くなります。もう1つは土曜の夜の直行便です。そちらを選ばれる場合は、ホテルを1泊追加します。両方の便の詳細を、たった今メールでお送りしました。目を通して、どちらがよいかお知らせください。お席を押さえておけるのは明日の正午までですので、早めのご連絡をお待ちしています。よろしくお願いいたします。",
+   "questions": [
+    {
+     "q": "Why is the speaker calling?",
+     "choices": [
+      "To confirm a payment",
+      "To recommend a new hotel",
+      "To ask for a passport number",
+      "To report a canceled flight"
+     ],
+     "answer": "D",
+     "type": "G",
+     "ja": "話し手はなぜ電話をしていますか。/ 便の欠航を知らせるため。",
+     "key": "Unfortunately, the airline has canceled the direct flight I booked for you, so I've been looking for another way to get you there.",
+     "why": "I'm calling about のあと、Unfortunately に続く文が用件です。ホテルは1泊追加の話だけで、新しいホテルの紹介(B)ではありません。"
+    },
+    {
+     "q": "What does the speaker say about the flight that stops in Denver?",
+     "choices": [
+      "It is more expensive.",
+      "It leaves on Saturday.",
+      "It arrives later than the original flight.",
+      "It has only one seat left."
+     ],
+     "answer": "C",
+     "type": "D",
+     "ja": "デンバーに止まる便について、話し手は何と言っていますか。/ 元の便より遅く着く。",
+     "key": "But it stops in Denver, so you'd get to Vancouver about three hours later than planned.",
+     "why": "Denver のすぐあとが答えです。土曜日に出発する(B)のは、もう1つの直行便です。"
+    },
+    {
+     "q": "What is the listener asked to do?",
+     "choices": [
+      "Call an airline",
+      "Choose a flight",
+      "Print a ticket",
+      "Send some documents"
+     ],
+     "answer": "B",
+     "type": "N",
+     "ja": "聞き手は何をするよう頼まれていますか。/ 便を選ぶ。",
+     "key": "Please look them over and tell me which one you'd like.",
+     "why": "Please が依頼の合図です。look over は「目を通す」。tell me which one you'd like を choose と言いかえています。"
+    }
+   ]
+  },
+  {
+   "intro": "excerpt from a meeting",
+   "lines": [
+    [
+     "uk_w1",
+     "Good morning, everyone. Before the store opens, I'd like to talk about the self-checkout machines that will be installed next month. There will be six of them near the east entrance, and we'll keep four regular checkout counters. Now, some of you have asked me what this means for your jobs. Well, I'm interviewing three new cashiers this week. What will change is how you spend your day. With shorter lines at the counters, you'll have more time to walk around the store and help shoppers find what they're looking for. That's something our customers have been asking for. The company that makes the machines will hold a training session here on the twentieth. It takes about an hour, and you'll be paid for your time."
+    ]
+   ],
+   "ja": "皆さん、おはようございます。開店前に、来月設置されるセルフレジについて話したいと思います。東の入り口の近くに6台置き、通常のレジは4か所残します。さて、これで自分の仕事はどうなるのかと、何人かから聞かれました。実は、今週、新しいレジ係の面接を3人する予定です。変わるのは、1日の過ごし方です。レジの列が短くなるので、店内を回って、お客様が探しているものを見つける手伝いをする時間が増えます。これは、以前からお客様に求められていたことです。機械を作っている会社が、20日にここで研修を行います。時間は約1時間で、その分の給料も支払われます。",
+   "questions": [
+    {
+     "q": "What is the speaker mainly discussing?",
+     "choices": [
+      "A holiday sale",
+      "A store's opening hours",
+      "A customer complaint",
+      "A new payment system"
+     ],
+     "answer": "D",
+     "type": "G",
+     "ja": "話し手は主に何について話していますか。/ 新しい支払いの仕組み。",
+     "key": "I'd like to talk about the self-checkout machines that will be installed next month.",
+     "why": "I'd like to talk about のあとが主題です。self-checkout machines(セルフレジ)を new payment system と言いかえています。Before the store opens は話をしている時間のことで、営業時間(B)の話ではありません。"
+    },
+    {
+     "q": "What does the speaker imply when she says, \"I'm interviewing three new cashiers this week\"?",
+     "choices": [
+      "She needs help with some interviews.",
+      "The listeners will not lose their jobs.",
+      "Some workers have not been trained well.",
+      "A training session may be delayed."
+     ],
+     "answer": "B",
+     "type": "M",
+     "ja": "「今週、新しいレジ係の面接を3人する予定です」と言うとき、話し手は何を示唆していますか。/ 聞き手が仕事を失うことはない。",
+     "key": "Now, some of you have asked me what this means for your jobs.",
+     "why": "直前の「自分の仕事はどうなるのか」という不安への答えです。レジ係を新しく採るほどなので、仕事はなくならないという意味になります。"
+    },
+    {
+     "q": "What will the listeners have more time to do?",
+     "choices": [
+      "Take breaks",
+      "Clean the entrance",
+      "Repair machines",
+      "Assist customers"
+     ],
+     "answer": "D",
+     "type": "D",
+     "ja": "聞き手は何をする時間が増えますか。/ 客を手伝う。",
+     "key": "With shorter lines at the counters, you'll have more time to walk around the store and help shoppers find what they're looking for.",
+     "why": "設問の have more time がそのまま聞こえます。help shoppers を assist customers と言いかえています。"
+    }
+   ]
+  },
+  {
+   "intro": "announcement and floor guide",
+   "lines": [
+    [
+     "uk_m1",
+     "Good afternoon, and welcome to the Norfield Museum. Please note that we'll be closing at three o'clock today, two hours earlier than usual, because our staff has to get ready for a private event this evening. We're also sorry to tell you that the second floor is closed today, since the lights there are being repaired. All other floors are open as usual, and the guided tour of the third floor will start at one thirty, as planned. To thank you for your understanding, we'd like to offer you another visit for free. Just hold on to today's ticket and show it at the front desk any time before the end of March. We hope you enjoy your afternoon with us."
+    ]
+   ],
+   "graphic": {
+    "title": "Norfield Museum",
+    "rows": [
+     [
+      "Floor",
+      "Exhibit"
+     ],
+     [
+      "1",
+      "Ancient Pottery"
+     ],
+     [
+      "2",
+      "Modern Photography"
+     ],
+     [
+      "3",
+      "Ocean Life"
+     ],
+     [
+      "4",
+      "Space Travel"
+     ]
+    ]
+   },
+   "ja": "こんにちは。ノーフィールド博物館へようこそ。本日は、今夜の貸し切りの催しの準備のため、いつもより2時間早い3時に閉館いたします。また、申し訳ございませんが、照明の修理のため、本日は2階を閉めております。ほかの階は通常どおりご覧いただけます。3階のガイドツアーは、予定どおり1時30分に始まります。ご理解への感謝として、もう一度無料でご来館いただけるようにいたします。本日のチケットを取っておき、3月末までに受付でお見せください。どうぞ楽しい午後をお過ごしください。",
+   "questions": [
+    {
+     "q": "Why will the museum close early today?",
+     "choices": [
+      "The weather is getting worse.",
+      "A tour has been canceled.",
+      "It is a national holiday.",
+      "A special event will take place."
+     ],
+     "answer": "D",
+     "type": "D",
+     "ja": "博物館は今日、なぜ早く閉まるのですか。/ 特別な催しがあるため。",
+     "key": "Please note that we'll be closing at three o'clock today, two hours earlier than usual, because our staff has to get ready for a private event this evening.",
+     "why": "because のあとが理由です。ツアーは予定どおり行われるので、Bは逆の内容です。"
+    },
+    {
+     "q": "Look at the graphic. Which exhibit is not open today?",
+     "choices": [
+      "Ancient Pottery",
+      "Modern Photography",
+      "Ocean Life",
+      "Space Travel"
+     ],
+     "answer": "B",
+     "type": "V",
+     "ja": "図表を見てください。今日見られない展示はどれですか。/ 現代写真。",
+     "key": "We're also sorry to tell you that the second floor is closed today, since the lights there are being repaired.",
+     "why": "閉まっているのは2階なので、表で2階の展示を探します。あとから聞こえる third floor はツアーの場所で、Cを選ばせるひっかけです。"
+    },
+    {
+     "q": "What are the listeners encouraged to do?",
+     "choices": [
+      "Keep their tickets",
+      "Become members",
+      "Join a photography class",
+      "Write a review"
+     ],
+     "answer": "A",
+     "type": "N",
+     "ja": "聞き手は何をするよう勧められていますか。/ チケットを取っておく。",
+     "key": "Just hold on to today's ticket and show it at the front desk any time before the end of March.",
+     "why": "hold on to は「手放さずに持っておく」。keep と言いかえています。"
+    }
+   ]
+  },
+  {
+   "intro": "podcast",
+   "lines": [
+    [
+     "us_w2",
+     "Welcome back to Working Smarter, the show that helps you get more out of your working day. My guest today is Dr. Samuel Reyes, who has spent twenty years studying how office workers take breaks. You might expect him to tell us to rest longer. In fact, his latest study found that several short breaks are better than one long one. He followed four hundred people for six months, and those who stood up for five minutes every hour made far fewer mistakes in the afternoon. His new book comes out next Tuesday, but you can already read the first chapter on our Web site. Later in the show, Dr. Reyes will answer questions from listeners, so please send us yours by text message. But first, let's hear how his research began."
+    ]
+   ],
+   "ja": "「ワーキング・スマーター」へようこそ。仕事の1日をもっと実りあるものにする番組です。今日のゲストは、会社員の休憩の取り方を20年間研究してきたサミュエル・レイエス博士です。もっと長く休みなさいと言われると思うかもしれません。ところが、最新の研究で分かったのは、長い休憩1回よりも、短い休憩を何回か取るほうがよいということでした。博士は400人を6か月間追い、1時間ごとに5分間立ち上がった人は、午後のミスがずっと少ないことを確かめました。新しい本は来週の火曜日に出ますが、第1章はもう番組のウェブサイトで読めます。番組の後半では、博士がリスナーの質問に答えますので、テキストメッセージでお送りください。まずは、研究の始まりについて聞きましょう。",
+   "questions": [
+    {
+     "q": "What is the main topic of the program?",
+     "choices": [
+      "Finding a better job",
+      "Taking breaks at work",
+      "Writing a first book",
+      "Designing an office"
+     ],
+     "answer": "B",
+     "type": "G",
+     "ja": "番組の主な話題は何ですか。/ 仕事中の休憩の取り方。",
+     "key": "My guest today is Dr. Samuel Reyes, who has spent twenty years studying how office workers take breaks.",
+     "why": "ゲストの紹介で話題が分かります。office は聞こえますが、オフィスの設計(D)の話ではありません。"
+    },
+    {
+     "q": "What did Dr. Reyes's study show?",
+     "choices": [
+      "Short breaks reduce errors.",
+      "Long breaks improve teamwork.",
+      "Mornings are best for meetings.",
+      "Many people work too late."
+     ],
+     "answer": "A",
+     "type": "D",
+     "ja": "レイエス博士の研究は何を示しましたか。/ 短い休憩はミスを減らす。",
+     "key": "He followed four hundred people for six months, and those who stood up for five minutes every hour made far fewer mistakes in the afternoon.",
+     "why": "In fact のあとに、予想と違う結果が続きます。made far fewer mistakes を reduce errors と言いかえています。"
+    },
+    {
+     "q": "According to the speaker, what is available on a Web site?",
+     "choices": [
+      "A list of questions",
+      "A recorded interview",
+      "Part of a book",
+      "A research video"
+     ],
+     "answer": "C",
+     "type": "D",
+     "ja": "話し手によると、ウェブサイトでは何が利用できますか。/ 本の一部。",
+     "key": "His new book comes out next Tuesday, but you can already read the first chapter on our Web site.",
+     "why": "the first chapter を part of a book と言いかえています。質問(A)は、テキストメッセージで送るものです。"
+    }
+   ]
+  },
+  {
+   "intro": "news report",
+   "lines": [
+    [
+     "us_m2",
+     "And now for local news. Starting this Monday, the Riverside Bridge will be closed to all vehicles for three weeks. Engineers who inspected the bridge last month found that several steel supports have to be replaced. The work was first planned for the summer, but the city decided to move it up for safety reasons. During this time, drivers can use the Elm Street Tunnel, although it's likely to be crowded in the mornings. To help commuters, the city will run additional buses between the north side and downtown from six to ten each morning. The path for walkers and cyclists will stay open. City officials are asking drivers to check the city's Web site for traffic information before they leave home. Coming up next, Nina Park has the sports news."
+    ]
+   ],
+   "ja": "続いて地域のニュースです。今週の月曜日から3週間、リバーサイド橋は全車両が通行止めになります。先月橋を点検した技術者が、鋼鉄の支えを何本か交換する必要があると判断しました。工事はもともと夏の予定でしたが、市は安全のために前倒しを決めました。この間、車はエルム通りのトンネルを使えますが、朝は混み合いそうです。通勤する人のために、市は毎朝6時から10時まで、北地区と中心街の間でバスを増やします。歩行者と自転車の道は引き続き通れます。市は車を使う人に、家を出る前に市のウェブサイトで交通情報を確かめるよう呼びかけています。このあとは、ニーナ・パークがスポーツをお伝えします。",
+   "questions": [
+    {
+     "q": "What is the report mainly about?",
+     "choices": [
+      "Repairs to a bridge",
+      "A new tunnel",
+      "An increase in bus fares",
+      "A cycling race"
+     ],
+     "answer": "A",
+     "type": "G",
+     "ja": "報道は主に何についてですか。/ 橋の修理。",
+     "key": "Starting this Monday, the Riverside Bridge will be closed to all vehicles for three weeks.",
+     "why": "通行止めと、支えの交換(have to be replaced)を合わせて repairs と言っています。トンネル(B)は前からある回り道です。"
+    },
+    {
+     "q": "What will the city do to help commuters?",
+     "choices": [
+      "Lower parking fees",
+      "Provide free bicycles",
+      "Widen a street",
+      "Add more buses"
+     ],
+     "answer": "D",
+     "type": "D",
+     "ja": "市は通勤する人のために何をしますか。/ バスを増やす。",
+     "key": "To help commuters, the city will run additional buses between the north side and downtown from six to ten each morning.",
+     "why": "設問の help commuters がそのまま聞こえます。run additional buses を add more buses と言いかえています。"
+    },
+    {
+     "q": "What are drivers asked to do?",
+     "choices": [
+      "Avoid using a tunnel",
+      "Leave home before six",
+      "Share rides with coworkers",
+      "Look at information online"
+     ],
+     "answer": "D",
+     "type": "N",
+     "ja": "車を使う人は何をするよう求められていますか。/ オンラインで情報を見る。",
+     "key": "City officials are asking drivers to check the city's Web site for traffic information before they leave home.",
+     "why": "asking drivers to のあとが答えです。check the Web site を look at information online と言いかえています。トンネルは使えると言っているのでAは違います。"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "en": "in charge of",
+   "ja": "〜を担当して"
+  },
+  {
+   "en": "get it over with",
+   "ja": "(いやなことを)早く済ませてしまう"
+  },
+  {
+   "en": "have someone take a look",
+   "ja": "人に見てもらう"
+  },
+  {
+   "en": "first thing this morning",
+   "ja": "今朝いちばんに"
+  },
+  {
+   "en": "How is ... coming along?",
+   "ja": "〜の進み具合はどうですか"
+  },
+  {
+   "en": "look after",
+   "ja": "世話をする、手入れをする"
+  },
+  {
+   "en": "turn in",
+   "ja": "(落とし物や書類を)届ける、提出する"
+  },
+  {
+   "en": "worth repairing",
+   "ja": "修理する価値がある"
+  },
+  {
+   "en": "hold on to",
+   "ja": "手放さずに持っておく"
+  },
+  {
+   "en": "move up",
+   "ja": "(予定を)前倒しする"
+  }
+ ]
+}
