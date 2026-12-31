@@ -5,8 +5,8 @@ on:
     branches: [main]
     paths: ["lessons/**", "listening/**", ".github/workflows/publish.yml"]
   schedule:
-    # 予備の実行（6:20 JST）。音声がまだない教材が残っていれば作り直し、なければ何もしない
-    - cron: "20 21 * * *"
+    # 予備の実行（3:20 JST。教材は前日の夜に届く）。音声がまだない教材が残っていれば作り直し、なければ何もしない
+    - cron: "20 18 * * *"
   workflow_dispatch:
     inputs:
       remake:
