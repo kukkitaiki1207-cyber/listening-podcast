@@ -1,0 +1,1149 @@
+{
+ "no": 4,
+ "date": "2027-01-01",
+ "level": 3,
+ "title": "いちごの追加注文と乗り継ぎに遅れた飛行機",
+ "focus": "直接は言われないことを、聞こえた事実から組み立てる力と、否定疑問文や付加疑問への答え方をねらいます。推測の設問は、提案とその返事のように2つの文を合わせて考えます。Wasn't や haven't you? は「〜したか」だけに読みかえ、したなら Yes、していないなら No と考えるのがこつです。",
+ "part2": [
+  {
+   "q": "Who's going to water the plants while you're away?",
+   "choices": [
+    "About a week, I think.",
+    "My assistant has agreed to do it.",
+    "The factory is far away."
+   ],
+   "answer": "B",
+   "type": "W",
+   "voices": [
+    "us_m2",
+    "uk_w1"
+   ],
+   "ja": "留守の間、植物の水やりは誰がするのですか。/ アシスタントが引き受けてくれました。",
+   "why": "Who に「アシスタント」と人で答えたBが正解。Aは期間の答えで How long と聞かれたときの形、Cは plants を「工場」の意味に取らせ、away もくり返したひっかけです。"
+  },
+  {
+   "q": "Wasn't the training manual supposed to arrive today?",
+   "choices": [
+    "Yes, but the printer is running behind.",
+    "The arrival gate has changed.",
+    "I took the training last year."
+   ],
+   "answer": "A",
+   "type": "Y",
+   "voices": [
+    "uk_w2",
+    "us_m1"
+   ],
+   "ja": "研修の手引きは今日届くはずではありませんでしたか。/ そうなのですが、印刷会社の作業が遅れています。",
+   "why": "否定疑問文は「今日届く予定だったか」と読みかえ、そのとおりなら Yes。but のあとで届かない理由を説明しています。Bは arrive と arrival、Cは training のひっかけです。"
+  },
+  {
+   "q": "Should we paint the hallway white or keep it gray?",
+   "choices": [
+    "Yes, the hall was full.",
+    "Something brighter would be nice.",
+    "We keep it in the drawer."
+   ],
+   "answer": "B",
+   "type": "R",
+   "voices": [
+    "us_w2",
+    "uk_m1"
+   ],
+   "ja": "廊下は白く塗りますか、それとも灰色のままにしますか。/ もっと明るい色がいいですね。",
+   "why": "選択の質問に、「明るいほう」、つまり白と答えたBが正解。A or B の質問に Yes では答えられません。Cは keep をくり返したひっかけです。"
+  },
+  {
+   "q": "Where's the nearest place to buy stamps?",
+   "choices": [
+    "He stamped my passport.",
+    "It's near the end of the book.",
+    "I have some extra ones in my desk."
+   ],
+   "answer": "C",
+   "type": "I",
+   "voices": [
+    "us_m3",
+    "uk_w2"
+   ],
+   "ja": "切手を買えるいちばん近い場所はどこですか。/ 机の中に余っているのがありますよ。",
+   "why": "場所を言わずに「買わなくても、私のをあげます」と遠回しに答えたCが正解。Aは stamps と stamped、Bは nearest と near のひっかけです。"
+  },
+  {
+   "q": "You've met our new supplier, haven't you?",
+   "choices": [
+    "Yes, we've run out of paper.",
+    "The supplies are on the shelf.",
+    "No, I was on leave when she visited."
+   ],
+   "answer": "C",
+   "type": "Y",
+   "voices": [
+    "uk_m2",
+    "us_w2"
+   ],
+   "ja": "新しい仕入れ先の方にはもうお会いになりましたよね。/ いいえ、いらしたときは休暇中でした。",
+   "why": "付加疑問は「会ったか」と読みかえ、会っていないなら No。on leave は「休暇中で」。Aは Yes で始まりますが、紙が切れた話で質問とつながりません。Bは supplier と supplies のひっかけです。"
+  },
+  {
+   "q": "My computer keeps shutting down by itself.",
+   "choices": [
+    "Please shut the window.",
+    "Have you tried a different power cable?",
+    "I went there by myself."
+   ],
+   "answer": "B",
+   "type": "T",
+   "voices": [
+    "uk_w1",
+    "us_m2"
+   ],
+   "ja": "パソコンが何度も勝手に切れてしまうんです。/ 別の電源コードを試してみましたか。",
+   "why": "困りごとに対して、解決の案を質問の形で返したBが正解。平叙文には質問で返すこともよくあります。Aは shut、Cは by itself と by myself のひっかけです。"
+  },
+  {
+   "q": "How often does the safety team check the fire alarms?",
+   "choices": [
+    "I paid by check.",
+    "They were alarmed by the news.",
+    "Every other month."
+   ],
+   "answer": "C",
+   "type": "W",
+   "voices": [
+    "us_m1",
+    "us_w2"
+   ],
+   "ja": "安全担当のチームは、火災報知器をどのくらいの頻度で点検しますか。/ 2か月に1回です。",
+   "why": "How often に頻度で答えたCが正解。every other month は「1か月おきに」。Aは check(小切手)、Bは alarms と alarmed のひっかけです。"
+  },
+  {
+   "q": "Don't you need a permit to park here?",
+   "choices": [
+    "The park opens at six.",
+    "Yes, I permitted him to leave.",
+    "Not after five o'clock."
+   ],
+   "answer": "C",
+   "type": "Y",
+   "voices": [
+    "us_w2",
+    "uk_m2"
+   ],
+   "ja": "ここに車を止めるには許可証がいるのではないですか。/ 5時を過ぎれば不要です。",
+   "why": "「許可証がいるか」と読みかえると、Cは「5時以降はいらない」という答えになります。Aは動詞の park(駐車する)と公園の park、Bは permit と permitted のひっかけです。"
+  },
+  {
+   "q": "Are you going to the outdoor concert on Saturday?",
+   "choices": [
+    "My cousin's getting married that day.",
+    "The door was left open.",
+    "He sat in the front row."
+   ],
+   "answer": "A",
+   "type": "I",
+   "voices": [
+    "uk_m1",
+    "us_w2"
+   ],
+   "ja": "土曜の野外コンサートには行きますか。/ その日はいとこの結婚式なんです。",
+   "why": "No と言わずに、別の用事を伝えて「行けない」と答えたAが正解。Bは outdoor と door、Cは Saturday と sat の音のひっかけです。"
+  },
+  {
+   "q": "Would you mind turning down the music a little?",
+   "choices": [
+    "Sorry, I didn't realize it was so loud.",
+    "Turn left at the corner.",
+    "Yes, she's a fine musician."
+   ],
+   "answer": "A",
+   "type": "R",
+   "voices": [
+    "uk_w2",
+    "us_m3"
+   ],
+   "ja": "音楽の音量を少し下げていただけますか。/ すみません、そんなに大きいとは気づきませんでした。",
+   "why": "Sorry で「すぐ下げます」という承諾を表したAが正解。Would you mind ...? への承諾では Yes を使わないことにも注意します。Bは turn、Cは music と musician のひっかけです。"
+  },
+  {
+   "q": "The client wants to see another version of the brochure.",
+   "choices": [
+    "My brother wants one, too.",
+    "How soon do they need it?",
+    "I prefer the older version of that song."
+   ],
+   "answer": "B",
+   "type": "T",
+   "voices": [
+    "us_m2",
+    "uk_w1"
+   ],
+   "ja": "お客様がパンフレットの別の案を見たいそうです。/ いつまでに必要ですか。",
+   "why": "報告を受けて、次に必要な情報をたずねたBが正解。Aは brochure と brother の音、Cは version をくり返したひっかけです。"
+  },
+  {
+   "q": "Did the package from the Boston office ever show up?",
+   "choices": [
+    "It's sitting on your chair.",
+    "The show starts at eight.",
+    "I packed a light lunch."
+   ],
+   "answer": "A",
+   "type": "Y",
+   "voices": [
+    "us_w2",
+    "uk_m1"
+   ],
+   "ja": "ボストンの事務所からの荷物は、結局届きましたか。/ あなたの椅子の上にありますよ。",
+   "why": "Yes を省き、置き場所を言って「届いた」と伝えたAが正解。show up は「現れる、届く」。Bは show、Cは package と packed のひっかけです。"
+  },
+  {
+   "q": "When can we start using the new break room?",
+   "choices": [
+    "He broke it this morning.",
+    "The furniture hasn't even been ordered.",
+    "For about fifteen minutes."
+   ],
+   "answer": "B",
+   "type": "I",
+   "voices": [
+    "us_m1",
+    "uk_w2"
+   ],
+   "ja": "新しい休憩室はいつから使えますか。/ 家具の注文さえまだなんです。",
+   "why": "時期を言わずに「まだ当分先だ」と遠回しに答えたBが正解。Aは break と broke、Cは休憩の長さを連想させるひっかけで、When の答えになりません。"
+  },
+  {
+   "q": "What did Ms. Arden say about our sales figures?",
+   "choices": [
+    "She was quite pleased with them.",
+    "The sale ends on Sunday.",
+    "I figured it out by myself."
+   ],
+   "answer": "A",
+   "type": "W",
+   "voices": [
+    "uk_w1",
+    "us_m3"
+   ],
+   "ja": "アーデンさんは私たちの売上の数字について何と言っていましたか。/ とても満足していました。",
+   "why": "What did ... say about に感想の内容で答えたAが正解。them は sales figures を指します。Bは sales と sale、Cは figures と figured のひっかけです。"
+  }
+ ],
+ "part3": [
+  {
+   "intro": "conversation",
+   "lines": [
+    [
+     "uk_w2",
+     "Thank you for calling Eastgate Public Library. How can I help you?"
+    ],
+    [
+     "us_m2",
+     "Hi. I run a small photography club, and we're looking for somewhere to meet on the evening of the fifteenth. Is your community room free?"
+    ],
+    [
+     "uk_w2",
+     "Let me look. Yes, it is, from six to nine. It seats about forty people, and local groups can use it at no charge."
+    ],
+    [
+     "us_m2",
+     "Wonderful. There'll only be twelve of us. We'd like to show some pictures, though. Do you have a projector?"
+    ],
+    [
+     "uk_w2",
+     "We did, but it stopped working last month, and the new one won't be here in time. You'd have to bring your own."
+    ],
+    [
+     "us_m2",
+     "That's fine. One of our members has one."
+    ],
+    [
+     "uk_w2",
+     "Great. Then please fill out the request form on our Web site today. The room gets booked quickly."
+    ]
+   ],
+   "ja": "女性:お電話ありがとうございます、イーストゲート公共図書館です。ご用件をどうぞ。男性:こんにちは。小さな写真クラブをやっていて、15日の夜に集まる場所を探しています。そちらの集会室は空いていますか。女性:お調べします。はい、6時から9時まで空いています。40人ほど座れて、地元の団体は無料で使えます。男性:よかった。こちらは12人だけです。ただ、写真を映したいんです。プロジェクターはありますか。女性:あったのですが、先月動かなくなってしまい、新しいものは間に合いません。ご自分でお持ちいただくことになります。男性:大丈夫です。会員の1人が持っています。女性:よかったです。では、今日のうちにウェブサイトの申込書にご記入ください。部屋はすぐ予約で埋まりますので。",
+   "questions": [
+    {
+     "q": "Why is the man calling?",
+     "choices": [
+      "To join a club",
+      "To reserve a room",
+      "To renew a library card",
+      "To order some photographs"
+     ],
+     "answer": "B",
+     "type": "G",
+     "ja": "男性はなぜ電話をしていますか。/ 部屋を予約するため。",
+     "key": "we're looking for somewhere to meet on the evening of the fifteenth",
+     "why": "集まる場所を探していて、集会室が空いているかを聞いているので、部屋の予約が用件です。club(A)は男性がすでに運営しているものです。"
+    },
+    {
+     "q": "What does the woman say about the library's projector?",
+     "choices": [
+      "It costs extra to use.",
+      "It must be returned by nine.",
+      "It is easy to carry.",
+      "It is out of order."
+     ],
+     "answer": "D",
+     "type": "D",
+     "ja": "女性は図書館のプロジェクターについて何と言っていますか。/ 故障している。",
+     "key": "it stopped working last month",
+     "why": "We did, but ... の but のあとが答えです。stopped working を out of order と言いかえています。9時(B)は部屋が空いている時間の終わりです。"
+    },
+    {
+     "q": "What does the woman tell the man to do?",
+     "choices": [
+      "Submit an online form",
+      "Visit the library in person",
+      "Buy a new projector",
+      "Arrive before six o'clock"
+     ],
+     "answer": "A",
+     "type": "N",
+     "ja": "女性は男性に何をするように言っていますか。/ オンラインの用紙を送る。",
+     "key": "please fill out the request form on our Web site today",
+     "why": "please のあとが答えです。fill out the form on our Web site を submit an online form と言いかえています。プロジェクターは会員が持っているので、買う(C)必要はありません。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation",
+   "lines": [
+    [
+     "uk_m1",
+     "Leah, I've just watched your training video for new employees. The part about our ordering system is very clear."
+    ],
+    [
+     "us_w2",
+     "Thanks. It took me all week to make. Does anything need changing?"
+    ],
+    [
+     "uk_m1",
+     "Well, it's twenty-five minutes long. There's also a building tour that morning, and a talk by the director. We only have an hour for everything."
+    ],
+    [
+     "us_w2",
+     "I see your point. I could take out the interviews at the beginning. That would bring it down to about fifteen minutes."
+    ],
+    [
+     "uk_m1",
+     "That should be fine. Could you finish it by Wednesday?"
+    ],
+    [
+     "us_w2",
+     "I think so. My laptop is too slow for editing, though, so I'll find out if the media room is free."
+    ],
+    [
+     "uk_m1",
+     "Good idea. I'll tell the director we're almost ready."
+    ]
+   ],
+   "ja": "男性:リア、新入社員向けの研修ビデオを今見ました。注文システムの部分がとても分かりやすいです。女性:ありがとうございます。作るのに丸1週間かかりました。直したほうがいいところはありますか。男性:そうですね、25分あります。その日の午前は、社内の見学と部長の話もあるんです。全部で1時間しかありません。女性:おっしゃることは分かります。最初のインタビューを外せます。そうすれば15分くらいになります。男性:それなら大丈夫でしょう。水曜までに仕上げられますか。女性:できると思います。ただ、私のノートパソコンは編集には遅すぎるので、メディア室が空いているか聞いてみます。男性:いいですね。部長には、ほぼ準備ができたと伝えておきます。",
+   "questions": [
+    {
+     "q": "What are the speakers mainly discussing?",
+     "choices": [
+      "A building tour",
+      "A job interview",
+      "A training video",
+      "An ordering mistake"
+     ],
+     "answer": "C",
+     "type": "G",
+     "ja": "2人は主に何について話していますか。/ 研修ビデオ。",
+     "key": "I've just watched your training video for new employees.",
+     "why": "最初の文で話題が決まります。tour(A)は同じ日の別の予定、interviews(B)はビデオから外す場面、ordering(D)はビデオの内容として出ただけです。"
+    },
+    {
+     "q": "What does the man mean when he says, \"We only have an hour for everything\"?",
+     "choices": [
+      "The tour will be canceled.",
+      "A meeting is about to begin.",
+      "The video should be shorter.",
+      "The director will arrive late."
+     ],
+     "answer": "C",
+     "type": "M",
+     "ja": "男性の「全部で1時間しかありません」という発言は、何を意味していますか。/ ビデオを短くしたほうがよい。",
+     "key": "it's twenty-five minutes long",
+     "why": "直前で「25分ある」「ほかに見学と話もある」と言っています。直してほしい点を聞かれた返事なので、長すぎるという意味です。女性も短くする方法を答えています。"
+    },
+    {
+     "q": "What does the woman say she will do?",
+     "choices": [
+      "Speak with the director",
+      "Interview a new employee",
+      "Buy a faster laptop",
+      "Check if a room is available"
+     ],
+     "answer": "D",
+     "type": "N",
+     "ja": "女性は何をすると言っていますか。/ 部屋が空いているか確かめる。",
+     "key": "I'll find out if the media room is free",
+     "why": "女性の I'll のあとが答えです。find out if ... is free を check if ... is available と言いかえています。部長に話す(A)のは男性です。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation with three speakers",
+   "lines": [
+    [
+     "us_m1",
+     "Ruth, Simon, our spring issue goes to the printer on Friday, and we still have an empty page. What happened to the article on home offices?"
+    ],
+    [
+     "uk_w1",
+     "The writer has been ill, so she couldn't finish it. We'll have to use it in the summer issue."
+    ],
+    [
+     "uk_m2",
+     "What about my interview with the chef from the Blue Lantern? It's already written, and we have some lovely photos."
+    ],
+    [
+     "us_m1",
+     "I thought that was too short to fill a page."
+    ],
+    [
+     "uk_m2",
+     "It is, but we could add one of his recipes."
+    ],
+    [
+     "uk_w1",
+     "Our readers would love that. They're always asking us for cooking ideas."
+    ],
+    [
+     "us_m1",
+     "All right, let's do it. Simon, can you get a recipe from him by tomorrow?"
+    ],
+    [
+     "uk_m2",
+     "Sure. I'll stop by his restaurant tonight. He usually has a few minutes after closing."
+    ]
+   ],
+   "ja": "男性1:ルース、サイモン、春号は金曜に印刷所へ送るのに、まだ1ページ空いています。在宅オフィスの記事はどうなりましたか。女性:ライターが病気で、書き終えられなかったんです。夏号で使うしかありません。男性2:ブルーランタンのシェフに私がインタビューした記事はどうですか。もう書けていますし、すてきな写真もあります。男性1:あれは1ページを埋めるには短すぎると思っていました。男性2:そうなんですが、シェフのレシピを1つ足せます。女性:読者はきっと喜びますよ。料理のアイデアがほしいと、いつも言われていますから。男性1:よし、そうしましょう。サイモン、明日までにレシピをもらえますか。男性2:はい。今夜、店に寄ってみます。閉店後ならたいてい少し時間があるので。",
+   "questions": [
+    {
+     "q": "Where do the speakers most likely work?",
+     "choices": [
+      "At a restaurant",
+      "At a magazine company",
+      "At a printing shop",
+      "At a furniture store"
+     ],
+     "answer": "B",
+     "type": "G",
+     "ja": "話し手たちはどこで働いていると考えられますか。/ 雑誌の会社。",
+     "key": "our spring issue goes to the printer on Friday, and we still have an empty page",
+     "why": "spring issue(春号)、article、readers がそろうので雑誌の会社です。印刷所(C)は原稿を送る先、レストラン(A)は取材の相手です。"
+    },
+    {
+     "q": "What does the woman say about a writer?",
+     "choices": [
+      "She writes about food.",
+      "She works at home.",
+      "She has been sick.",
+      "She sent the wrong photos."
+     ],
+     "answer": "C",
+     "type": "D",
+     "ja": "女性はライターについて何と言っていますか。/ 病気だった。",
+     "key": "The writer has been ill, so she couldn't finish it.",
+     "why": "ill を sick と言いかえています。home offices は記事の題材で、ライターが家で働いている(B)という話ではありません。"
+    },
+    {
+     "q": "What will Simon most likely do tonight?",
+     "choices": [
+      "Meet with a chef",
+      "Take some photographs",
+      "Finish an article on offices",
+      "Contact a printer"
+     ],
+     "answer": "A",
+     "type": "F",
+     "ja": "サイモンは今夜何をすると考えられますか。/ シェフに会う。",
+     "key": "I'll stop by his restaurant tonight.",
+     "why": "「シェフからレシピをもらって」と頼まれ、「今夜、店に寄る」と答えています。2つを合わせると、シェフに会うと推測できます。写真(B)はもうそろっています。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation and list of services",
+   "graphic": {
+    "title": "Parcel Services to Canada",
+    "rows": [
+     [
+      "Service",
+      "Delivery Time"
+     ],
+     [
+      "Economy",
+      "10 days"
+     ],
+     [
+      "Standard",
+      "5 days"
+     ],
+     [
+      "Express",
+      "3 days"
+     ],
+     [
+      "Priority",
+      "2 days"
+     ]
+    ]
+   },
+   "lines": [
+    [
+     "us_w2",
+     "Hi. I'd like to send this box to Montreal. It's full of product samples."
+    ],
+    [
+     "uk_m2",
+     "Certainly. Here's a list of our services. When does it need to be there?"
+    ],
+    [
+     "us_w2",
+     "My client is showing them to her manager this Thursday, so they can't be late."
+    ],
+    [
+     "uk_m2",
+     "Well, today's Monday, so three days would be just enough. But there's been heavy snow up there, and some packages are arriving late. The two-day service would be safer."
+    ],
+    [
+     "us_w2",
+     "You're right. I'd rather not take any chances. I'll go with that one."
+    ],
+    [
+     "uk_m2",
+     "Good choice. Now, could you write down everything that's in the box on this form? It's for customs."
+    ],
+    [
+     "us_w2",
+     "Sure. And I'll need a receipt, please. My company will pay me back."
+    ]
+   ],
+   "ja": "女性:こんにちは。この箱をモントリオールに送りたいのですが。商品の見本がいっぱい入っています。男性:かしこまりました。こちらがサービスの一覧です。いつまでに届く必要がありますか。女性:お客様が今週の木曜に上司の方に見せるので、遅れるわけにはいかないんです。男性:今日は月曜ですから、3日ならちょうど間に合います。ただ、あちらは大雪で、荷物の到着が遅れることがあります。2日のサービスのほうが安全でしょう。女性:そうですね。念のため安全なほうにします。それにします。男性:いいと思います。では、この用紙に、箱の中身を全部書いていただけますか。税関用です。女性:はい。それと領収書もお願いします。会社が払い戻してくれるので。",
+   "questions": [
+    {
+     "q": "Where does the conversation most likely take place?",
+     "choices": [
+      "At a post office",
+      "At an airport",
+      "At a ski shop",
+      "At a client's office"
+     ],
+     "answer": "A",
+     "type": "G",
+     "ja": "この会話はどこで行われていると考えられますか。/ 郵便局。",
+     "key": "I'd like to send this box to Montreal.",
+     "why": "箱を送りたいという最初の用件で決まります。snow はスキー(C)ではなく、荷物が遅れる理由として出ています。"
+    },
+    {
+     "q": "Look at the graphic. Which service will the woman use?",
+     "choices": [
+      "Economy",
+      "Standard",
+      "Express",
+      "Priority"
+     ],
+     "answer": "D",
+     "type": "V",
+     "ja": "図表を見てください。女性はどのサービスを使いますか。/ プライオリティ。",
+     "key": "The two-day service would be safer.",
+     "why": "聞こえるのは日数、答えるのはサービスの名前です。先に出る three days は雪で遅れるおそれがあり、2日の行にある Priority を選びます。"
+    },
+    {
+     "q": "What does the man ask the woman to do?",
+     "choices": [
+      "List the contents of a box",
+      "Show her passport",
+      "Pay with a credit card",
+      "Come back on Thursday"
+     ],
+     "answer": "A",
+     "type": "N",
+     "ja": "男性は女性に何をするよう頼んでいますか。/ 箱の中身を書き出す。",
+     "key": "could you write down everything that's in the box on this form?",
+     "why": "could you のあとが答えです。write down everything that's in the box を list the contents と言いかえています。木曜(D)は見本が使われる日です。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation",
+   "lines": [
+    [
+     "us_m3",
+     "Excuse me. My flight from Dublin landed late, and I've missed my connection to Zurich. Is there another one today?"
+    ],
+    [
+     "uk_w2",
+     "Let me check, sir. There's one at four ten, but every seat has been taken. The next one isn't until eight thirty."
+    ],
+    [
+     "us_m3",
+     "That's too late. I have to give a speech there at seven. Is there any other way?"
+    ],
+    [
+     "uk_w2",
+     "You could fly to Basel at two fifteen. From there, it's only an hour by train, and we'd pay for your ticket."
+    ],
+    [
+     "us_m3",
+     "That would work. Where do I go?"
+    ],
+    [
+     "uk_w2",
+     "Gate 22, at the far end of the terminal. Boarding starts in ten minutes. We'll send your suitcase on to your hotel."
+    ],
+    [
+     "us_m3",
+     "Thanks for your help. I'll head over there now."
+    ]
+   ],
+   "ja": "男性:すみません。ダブリンからの便が遅れて着いて、チューリッヒ行きの乗り継ぎに間に合いませんでした。今日、ほかの便はありますか。女性:お調べします。4時10分の便がありますが、満席です。その次は8時半までありません。男性:それでは遅すぎます。向こうで7時にスピーチをしないといけないんです。ほかに方法はありませんか。女性:2時15分の便でバーゼルへ飛ぶことができます。そこからは列車でわずか1時間ですし、切符代は当社が負担します。男性:それなら間に合います。どこへ行けばいいですか。女性:ターミナルのいちばん奥の22番ゲートです。10分後に搭乗が始まります。スーツケースはホテルへお送りします。男性:助かりました。今からそちらへ向かいます。",
+   "questions": [
+    {
+     "q": "Who most likely is the woman?",
+     "choices": [
+      "An airline employee",
+      "A train conductor",
+      "A hotel clerk",
+      "An event organizer"
+     ],
+     "answer": "A",
+     "type": "G",
+     "ja": "女性はどんな人だと考えられますか。/ 航空会社の社員。",
+     "key": "You could fly to Basel at two fifteen.",
+     "why": "乗り継ぎ便を調べ、別の便や搭乗口を案内しているので航空会社の人です。train や hotel は、案内の中で出ただけです。"
+    },
+    {
+     "q": "What does the woman say about the four ten flight?",
+     "choices": [
+      "It has been canceled.",
+      "It leaves from Gate 22.",
+      "It is full.",
+      "It goes to Basel."
+     ],
+     "answer": "C",
+     "type": "D",
+     "ja": "女性は4時10分の便について何と言っていますか。/ 満席である。",
+     "key": "There's one at four ten, but every seat has been taken.",
+     "why": "every seat has been taken(席が全部取られている)を full と言いかえています。22番ゲート(B)とバーゼル(D)は、2時15分の便の話です。"
+    },
+    {
+     "q": "How will the man most likely get to Zurich?",
+     "choices": [
+      "By plane and train",
+      "By rental car",
+      "On an evening flight",
+      "On an airport bus"
+     ],
+     "answer": "A",
+     "type": "F",
+     "ja": "男性はどうやってチューリッヒへ行くと考えられますか。/ 飛行機と列車で。",
+     "key": "You could fly to Basel at two fifteen. From there, it's only an hour by train",
+     "why": "この案に、男性が That would work と答えて搭乗口へ向かいます。行き方をまとめて言う文はないので、案と返事を合わせて推測します。夜の便(C)は遅すぎると断っています。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation",
+   "lines": [
+    [
+     "uk_w1",
+     "Hello, Derek? This is Fiona in the legal department. I picked up my new laptop this morning, but I can't open any of the shared folders."
+    ],
+    [
+     "us_m1",
+     "I see. Can you get into your e-mail?"
+    ],
+    [
+     "uk_w1",
+     "Yes, that's working fine. It's only the folders."
+    ],
+    [
+     "us_m1",
+     "Then it's probably your password. The old one sometimes stops working when people change computers. I'll give you a temporary one."
+    ],
+    [
+     "uk_w1",
+     "Will that take long? I have to send a contract to a client by noon, and it's in one of those folders."
+    ],
+    [
+     "us_m1",
+     "Just a couple of minutes. I'll send it to your phone. Once you're in, please set up a new password right away. The temporary one only works once."
+    ],
+    [
+     "uk_w1",
+     "I will. Thanks so much."
+    ]
+   ],
+   "ja": "女性:もしもし、デレクさんですか。法務部のフィオナです。今朝新しいノートパソコンを受け取ったのですが、共有フォルダーがどれも開けないんです。男性:そうですか。メールには入れますか。女性:はい、それは問題なく動いています。フォルダーだけなんです。男性:それなら、おそらくパスワードですね。パソコンを替えると、古いものが使えなくなることがあるんです。仮のものをお渡しします。女性:時間はかかりますか。正午までにお客様に契約書を送らないといけないのですが、そのフォルダーの1つに入っているんです。男性:ほんの2、3分です。電話に送ります。入れたら、すぐに新しいパスワードを設定してください。仮のものは1回しか使えませんので。女性:そうします。本当にありがとうございます。",
+   "questions": [
+    {
+     "q": "What problem does the woman have?",
+     "choices": [
+      "Her laptop is missing.",
+      "Her e-mail is not working.",
+      "She lost her phone.",
+      "She cannot access some files."
+     ],
+     "answer": "D",
+     "type": "D",
+     "ja": "女性はどんな問題を抱えていますか。/ 一部のファイルを開けない。",
+     "key": "I can't open any of the shared folders",
+     "why": "can't open を cannot access と言いかえています。メール(B)は working fine と言っているので、問題ではありません。"
+    },
+    {
+     "q": "What does the woman need to do by noon?",
+     "choices": [
+      "Meet a client",
+      "Send a document",
+      "Return an old computer",
+      "Sign a contract"
+     ],
+     "answer": "B",
+     "type": "D",
+     "ja": "女性は正午までに何をする必要がありますか。/ 書類を送る。",
+     "key": "I have to send a contract to a client by noon",
+     "why": "contract を a document と言いかえています。client や contract は選択肢にも出ますが、会う(A)や署名する(D)ではなく send です。動詞まで聞き取ります。"
+    },
+    {
+     "q": "What does the man tell the woman to do?",
+     "choices": [
+      "Restart her computer",
+      "Call him back later",
+      "Come to his office",
+      "Create a new password"
+     ],
+     "answer": "D",
+     "type": "N",
+     "ja": "男性は女性に何をするように言っていますか。/ 新しいパスワードを作る。",
+     "key": "please set up a new password right away",
+     "why": "please のあとが答えです。set up を create と言いかえています。仮のパスワードは男性が送り、そのあと女性が自分で新しいものを作ります。"
+    }
+   ]
+  },
+  {
+   "intro": "conversation",
+   "lines": [
+    [
+     "us_w2",
+     "Hi, Mr. Keller. It's Joan from Corner Basket Grocery. Your strawberries sold out in two days! Could we get twice as many next week?"
+    ],
+    [
+     "us_m2",
+     "I'd love to say yes, but it's been raining so much that they're growing slowly. I can only pick the same amount as last time."
+    ],
+    [
+     "us_w2",
+     "I understand. Is anything else ready?"
+    ],
+    [
+     "us_m2",
+     "The spinach is doing very well. I could bring you a few boxes."
+    ],
+    [
+     "us_w2",
+     "Please do. Ours comes from two hundred miles away, and it doesn't look very good by the time it gets here. I'd love to have some that's grown close by."
+    ],
+    [
+     "us_m2",
+     "Well, my fields are only ten minutes from your store. I'll pick it on Tuesday morning and have it there before you open."
+    ],
+    [
+     "us_w2",
+     "Perfect. I'll make some space near the entrance."
+    ]
+   ],
+   "ja": "女性:こんにちは、ケラーさん。コーナーバスケット食料品店のジョーンです。そちらのいちごが2日で売り切れたんです。来週は2倍の量をいただけますか。男性:はいと言いたいところですが、雨が多くて育つのが遅いんです。前回と同じ量しか摘めません。女性:分かりました。ほかに何か出せるものはありますか。男性:ほうれん草がとてもよく育っています。何箱かお持ちできますよ。女性:お願いします。うちのは200マイル離れた所から来るので、着くころにはあまり見た目がよくなくて。近くで育ったものがあるとうれしいです。男性:うちの畑はお店からほんの10分です。火曜の朝に摘んで、開店前にお届けします。女性:申し分ないです。入口の近くに場所を空けておきます。",
+   "questions": [
+    {
+     "q": "Who most likely is the man?",
+     "choices": [
+      "A truck driver",
+      "A farmer",
+      "A chef",
+      "A store manager"
+     ],
+     "answer": "B",
+     "type": "G",
+     "ja": "男性はどんな人だと考えられますか。/ 農家の人。",
+     "key": "I can only pick the same amount as last time.",
+     "why": "pick(摘む)や my fields(うちの畑)から、作物を育てている人だと分かります。店(D)の側は女性です。"
+    },
+    {
+     "q": "Why is the man unable to provide more strawberries?",
+     "choices": [
+      "He sold them to another store.",
+      "He needs more workers.",
+      "The weather has been wet.",
+      "A delivery truck broke down."
+     ],
+     "answer": "C",
+     "type": "D",
+     "ja": "男性はなぜいちごを増やせないのですか。/ 雨の多い天気だったから。",
+     "key": "it's been raining so much that they're growing slowly",
+     "why": "raining so much を The weather has been wet と言いかえています。sold out は女性の店で売り切れたという話で、ほかの店に売った(A)のではありません。"
+    },
+    {
+     "q": "What is suggested about the spinach the man will bring?",
+     "choices": [
+      "It is sold at a low price.",
+      "It will be very fresh.",
+      "It comes from far away.",
+      "It will arrive in the afternoon."
+     ],
+     "answer": "B",
+     "type": "F",
+     "ja": "男性が持ってくるほうれん草について何が分かりますか。/ とても新鮮である。",
+     "key": "I'll pick it on Tuesday morning and have it there before you open.",
+     "why": "朝に摘んで、10分の距離を開店前に届けるという事実から、とても新鮮だと推測できます。遠くから来る(C)のは、店が今扱っているほうれん草です。"
+    }
+   ]
+  }
+ ],
+ "part4": [
+  {
+   "intro": "telephone message",
+   "lines": [
+    [
+     "uk_m1",
+     "Hello, Ms. Petrov. This is Alan Reed, the manager of Linden Court Apartments. I'm calling to let you know that the water in your building will be turned off this Wednesday, from nine in the morning until about two in the afternoon. We were going to replace the old pipes next month, but yesterday someone noticed water coming out of one of them, so we've decided to do it right away. You may want to fill a few bottles the night before. We'll also have drinking water in the lobby. One more thing. The workers have to get into the storage room on the ground floor, and I believe your bicycle is in there. Could you take it out by Tuesday evening? If that's difficult, call me and I'll do it for you. Thank you."
+    ]
+   ],
+   "ja": "ペトロフ様、リンデンコート・アパートの管理人のアラン・リードです。今週の水曜、午前9時から午後2時ごろまで、お住まいの建物の水道が止まることをお知らせします。古い水道管は来月交換する予定でしたが、昨日、そのうちの1本から水が出ているのに気づいた方がいたので、すぐに行うことにしました。前の晩に、ボトルに何本か水をくんでおくとよいと思います。ロビーにも飲み水をご用意します。もう1つあります。作業員が1階の倉庫に入る必要があるのですが、そこにペトロフ様の自転車があると思います。火曜の夕方までに出していただけますか。難しければ、お電話をくだされば私がいたします。よろしくお願いします。",
+   "questions": [
+    {
+     "q": "What is the purpose of the message?",
+     "choices": [
+      "To advertise an apartment",
+      "To give notice of some work",
+      "To ask for a rent payment",
+      "To report a stolen bicycle"
+     ],
+     "answer": "B",
+     "type": "G",
+     "ja": "このメッセージの目的は何ですか。/ 工事を知らせること。",
+     "key": "I'm calling to let you know that the water in your building will be turned off this Wednesday",
+     "why": "I'm calling to のあとが目的です。水道管の交換で水が止まるという知らせを、notice of some work とまとめています。自転車(D)は最後の頼みごとに出てくるだけです。"
+    },
+    {
+     "q": "Why has the work been moved to an earlier date?",
+     "choices": [
+      "The workers will be on vacation.",
+      "The residents complained.",
+      "A leak was discovered.",
+      "The parts arrived early."
+     ],
+     "answer": "C",
+     "type": "D",
+     "ja": "なぜ工事の日が早まったのですか。/ 水漏れが見つかったから。",
+     "key": "yesterday someone noticed water coming out of one of them, so we've decided to do it right away",
+     "why": "予定変更の話は but のあとに理由が来ます。noticed water coming out を a leak was discovered と言いかえています。"
+    },
+    {
+     "q": "What does the speaker ask the listener to do?",
+     "choices": [
+      "Bring some bottles to the lobby",
+      "Unlock a storage room",
+      "Stay home on Wednesday",
+      "Remove an item from a room"
+     ],
+     "answer": "D",
+     "type": "N",
+     "ja": "話し手は聞き手に何をするよう頼んでいますか。/ 部屋から物を出す。",
+     "key": "Could you take it out by Tuesday evening?",
+     "why": "take it out の it は、前の文の your bicycle です。それを an item と言いかえています。ボトル(A)は自分の家で水をくんでおくためのものです。"
+    }
+   ]
+  },
+  {
+   "intro": "excerpt from a meeting",
+   "lines": [
+    [
+     "uk_w1",
+     "Next, I'd like to talk about our working hours. Starting in February, we're going to try something new. Instead of everyone coming in at nine, you'll be able to start at any time between seven and ten, as long as you work eight hours. We'll do this for three months, and then we'll decide whether to keep it. Now, I know some of you are worried that it'll be hard to get everyone together for meetings. Well, our Toronto branch has been doing this for two years, and nobody there wants to go back to the old way. Of course, we'll need to know when each person will be here. So every Friday, please enter your starting times for the following week in the online calendar. I'll e-mail you a link to it this afternoon."
+    ]
+   ],
+   "ja": "次に、勤務時間についてお話しします。2月から、新しいことを試します。全員が9時に出社する代わりに、8時間働きさえすれば、7時から10時の間のいつ始めてもよくなります。これを3か月続け、そのあとも続けるかどうかを決めます。さて、会議で全員が集まるのが難しくなるのではと心配している人もいますね。実は、トロント支店では2年前からこうしていて、元のやり方に戻りたいという人はいません。もちろん、それぞれがいつ会社にいるかは知っておく必要があります。そこで毎週金曜に、次の週の始業時刻をオンラインのカレンダーに入力してください。今日の午後、リンクをメールで送ります。",
+   "questions": [
+    {
+     "q": "What is the speaker mainly discussing?",
+     "choices": [
+      "The opening of a branch",
+      "A flexible work schedule",
+      "A plan to hire staff",
+      "A new meeting room"
+     ],
+     "answer": "B",
+     "type": "G",
+     "ja": "話し手は主に何について話していますか。/ 自由のきく勤務時間。",
+     "key": "you'll be able to start at any time between seven and ten",
+     "why": "「7時から10時の間のいつ始めてもよい」を flexible と言いかえています。支店(A)は例として、会議は心配ごととして出ただけです。"
+    },
+    {
+     "q": "What does the speaker imply when she says, \"our Toronto branch has been doing this for two years\"?",
+     "choices": [
+      "The new system can work well.",
+      "Some staff will move to Toronto.",
+      "The trial period is too short.",
+      "The Toronto branch is very busy."
+     ],
+     "answer": "A",
+     "type": "M",
+     "ja": "話し手の「トロント支店では2年前からこうしています」という発言は、何を示していますか。/ 新しいやり方はうまくいく。",
+     "key": "some of you are worried that it'll be hard to get everyone together for meetings",
+     "why": "直前の心配に対する答えです。すでに2年続いている例を出して「心配しなくても大丈夫」と伝えています。引用のすぐ前の文を聞くのがこつです。"
+    },
+    {
+     "q": "What should the listeners enter in the calendar?",
+     "choices": [
+      "Their vacation plans",
+      "The topics of meetings",
+      "Their sales results",
+      "The times they will start work"
+     ],
+     "answer": "D",
+     "type": "D",
+     "ja": "聞き手はカレンダーに何を入力すべきですか。/ 仕事を始める時刻。",
+     "key": "please enter your starting times for the following week in the online calendar",
+     "why": "設問の enter in the calendar を本文で待ちます。starting times を the times they will start work と言いかえています。meetings(B)は前の話題です。"
+    }
+   ]
+  },
+  {
+   "intro": "announcement and store guide",
+   "graphic": {
+    "title": "Dalton's Supermarket: Store Guide",
+    "rows": [
+     [
+      "Aisle",
+      "Products"
+     ],
+     [
+      "1",
+      "Breakfast foods"
+     ],
+     [
+      "2",
+      "Canned goods"
+     ],
+     [
+      "3",
+      "Frozen foods"
+     ],
+     [
+      "4",
+      "Cleaning products"
+     ]
+    ]
+   },
+   "lines": [
+    [
+     "us_m3",
+     "Attention, shoppers. Thank you for coming to Dalton's Supermarket. Because of the holiday, we'll be closing at six o'clock this evening instead of nine. Please bring your items to the checkout counters by ten minutes to six. We'd also like to correct a mistake. Our advertisement in this morning's paper says that everything in aisle three is twenty percent off today. In fact, the discount is for aisle one. We're sorry for the confusion. Finally, if you have a few extra minutes, stop by the table near the main entrance. Our bakers are handing out slices of their new lemon cake, and they'd love to know what you think. Just write a few words on one of the cards and drop it in the box. Thank you for shopping at Dalton's, and enjoy the holiday."
+    ]
+   ],
+   "ja": "お買い物中の皆様にお知らせします。ドルトンズ・スーパーマーケットにお越しいただき、ありがとうございます。本日は祝日のため、9時ではなく6時に閉店いたします。お品物は5時50分までにレジへお持ちください。また、おわびして訂正いたします。今朝の新聞広告に、本日は3番通路の商品がすべて2割引とありますが、正しくは1番通路です。混乱を招き、申し訳ございません。最後に、少しお時間がありましたら、正面入口近くのテーブルにお立ち寄りください。パン職人が新しいレモンケーキをお配りしていて、皆様の感想を聞きたがっています。カードに一言書いて、箱に入れてください。ドルトンズをご利用いただきありがとうございます。よい祝日をお過ごしください。",
+   "questions": [
+    {
+     "q": "What does the speaker say about the store today?",
+     "choices": [
+      "It has hired new bakers.",
+      "It will close earlier than usual.",
+      "It has opened a new entrance.",
+      "It will accept cash only."
+     ],
+     "answer": "B",
+     "type": "D",
+     "ja": "話し手は今日の店について何と言っていますか。/ いつもより早く閉まる。",
+     "key": "we'll be closing at six o'clock this evening instead of nine",
+     "why": "instead of nine(9時ではなく)から、ふだんより早いと分かります。bakers と entrance は、最後のケーキの案内に出てくる語です。"
+    },
+    {
+     "q": "Look at the graphic. What can shoppers buy at a discount today?",
+     "choices": [
+      "Breakfast foods",
+      "Canned goods",
+      "Frozen foods",
+      "Cleaning products"
+     ],
+     "answer": "A",
+     "type": "V",
+     "ja": "図表を見てください。今日、割引で買えるものは何ですか。/ 朝食用の食品。",
+     "key": "In fact, the discount is for aisle one.",
+     "why": "聞こえるのは通路の番号、答えるのは商品です。先に出る aisle three は広告の間違いで、In fact のあとの aisle one が正しい番号です。訂正の前の番号で選ぶとCになってしまいます。"
+    },
+    {
+     "q": "What are the listeners invited to do?",
+     "choices": [
+      "Order a holiday cake",
+      "Take a baking class",
+      "Bring in an advertisement",
+      "Give their opinions"
+     ],
+     "answer": "D",
+     "type": "N",
+     "ja": "聞き手は何をするよう誘われていますか。/ 感想を伝える。",
+     "key": "Just write a few words on one of the cards and drop it in the box.",
+     "why": "they'd love to know what you think(感想を知りたい)とカードの話を合わせて、give their opinions と言いかえています。ケーキは試食で、注文(A)の案内はありません。"
+    }
+   ]
+  },
+  {
+   "intro": "speech",
+   "lines": [
+    [
+     "uk_w2",
+     "Good evening, everyone. We're here tonight to say goodbye to Victor Lindqvist, who is retiring after thirty-one years with Marrow Engineering. When Victor joined us, we had just one small office above a bakery. Since then, he's helped to design more than forty bridges. But if you ask Victor what he's proudest of, he won't mention any of them. He'll tell you about the training program he started for young engineers. Over two hundred people have completed it, and I'm one of them. In fact, I still have the notebook he gave me on my first day. Now, Victor tells me he's going to sail along the coast of Norway this summer, so we've all put some money together and bought him a good waterproof jacket. Victor, please come up here and join me."
+    ]
+   ],
+   "ja": "皆さん、こんばんは。今夜は、マロー・エンジニアリングに31年勤めて退職するビクター・リンドクビストさんを送り出すために集まりました。ビクターさんが入社したとき、会社にはパン屋の上の小さな事務所が1つあるだけでした。それ以来、彼は40を超える橋の設計に携わってきました。でも、いちばん誇りに思うものは何かと聞いても、橋の話は出てきません。若い技術者のために始めた研修プログラムの話をするはずです。200人以上が修了していて、私もその1人です。実は、初日にもらったノートを今も持っています。さて、この夏はノルウェーの海岸沿いを船で旅するそうなので、みんなでお金を出し合って、上等な防水の上着を買いました。ビクターさん、どうぞこちらへ。",
+   "questions": [
+    {
+     "q": "What is the purpose of the event?",
+     "choices": [
+      "To open a new office",
+      "To mark the completion of a bridge",
+      "To welcome young engineers",
+      "To honor a retiring employee"
+     ],
+     "answer": "D",
+     "type": "G",
+     "ja": "この催しの目的は何ですか。/ 退職する社員をたたえること。",
+     "key": "We're here tonight to say goodbye to Victor Lindqvist, who is retiring",
+     "why": "We're here tonight to のあとが目的です。office、bridges、young engineers は、どれも本人の経歴の中に出てくる語です。"
+    },
+    {
+     "q": "What is Mr. Lindqvist most proud of?",
+     "choices": [
+      "A famous bridge",
+      "An industry award",
+      "A training program",
+      "A book for engineers"
+     ],
+     "answer": "C",
+     "type": "D",
+     "ja": "リンドクビストさんが最も誇りに思っているものは何ですか。/ 研修プログラム。",
+     "key": "He'll tell you about the training program he started for young engineers.",
+     "why": "proudest のあとに「橋の話は出てこない」と打ち消しがあり、次の文が本当の答えです。先に聞こえた bridges(A)に飛びつかないようにします。"
+    },
+    {
+     "q": "What is suggested about the speaker?",
+     "choices": [
+      "She learned from Mr. Lindqvist's program.",
+      "She will take a trip to Norway.",
+      "She joined the company recently.",
+      "She used to work at a bakery."
+     ],
+     "answer": "A",
+     "type": "F",
+     "ja": "話し手について何が分かりますか。/ リンドクビストさんのプログラムで学んだ。",
+     "key": "Over two hundred people have completed it, and I'm one of them.",
+     "why": "it は研修プログラムを指し、I'm one of them から話し手も修了者だと分かります。ノルウェーへ行く(B)のは退職する本人です。"
+    }
+   ]
+  },
+  {
+   "intro": "news report",
+   "lines": [
+    [
+     "us_w2",
+     "In business news, the bicycle rental company Pedalway will begin serving the city of Carlow this spring. Residents will be able to pick up a bicycle at any of sixty stations and return it to any other. Pedalway was planning to start in January, but it couldn't get enough batteries for its electric bicycles. The batteries are now expected in March, and the service will begin on the first of April. Rides will cost two dollars for the first thirty minutes, but anyone studying at the local university will pay only half of that. The company is also looking for forty people to repair the bicycles and move them between stations. No experience is necessary, since all new workers will be taught everything they need to know in their first two weeks. Applications will be accepted until the end of February."
+    ]
+   ],
+   "ja": "経済ニュースです。自転車レンタルのペダルウェイ社が、この春、カーロウ市でサービスを始めます。住民は60か所ある駐輪所のどこでも自転車を借りられ、別の場所に返すことができます。同社は1月に始める予定でしたが、電動自転車用のバッテリーを十分に確保できませんでした。バッテリーは3月に届く見込みで、サービスは4月1日に始まります。料金は最初の30分が2ドルですが、地元の大学で学ぶ人は半額です。同社はまた、自転車の修理や駐輪所間の移動を行う人を40人募集しています。新しく入る人は全員、最初の2週間で必要なことをすべて教わるので、経験は必要ありません。応募は2月末まで受け付けています。",
+   "questions": [
+    {
+     "q": "Why was the start of the service delayed?",
+     "choices": [
+      "Some stations were not finished.",
+      "The weather was too cold.",
+      "Some parts were not available.",
+      "The city asked for changes."
+     ],
+     "answer": "C",
+     "type": "D",
+     "ja": "なぜサービスの開始が遅れたのですか。/ 部品が手に入らなかったから。",
+     "key": "it couldn't get enough batteries for its electric bicycles",
+     "why": "was planning to ..., but の but のあとが遅れた理由です。batteries を some parts、couldn't get を not available と言いかえています。"
+    },
+    {
+     "q": "Who can receive a discount?",
+     "choices": [
+      "City employees",
+      "Students",
+      "Early customers",
+      "Bicycle owners"
+     ],
+     "answer": "B",
+     "type": "D",
+     "ja": "割引を受けられるのは誰ですか。/ 学生。",
+     "key": "anyone studying at the local university will pay only half of that",
+     "why": "studying at the university を students、pay only half を discount と言いかえています。discount という語は音声に出ないので、金額の話を待ちます。"
+    },
+    {
+     "q": "What does the speaker say about the jobs?",
+     "choices": [
+      "They are only for students.",
+      "They last for two weeks.",
+      "Training will be provided.",
+      "Experience is required."
+     ],
+     "answer": "C",
+     "type": "D",
+     "ja": "話し手は仕事について何と言っていますか。/ 研修が受けられる。",
+     "key": "all new workers will be taught everything they need to know in their first two weeks",
+     "why": "will be taught を training will be provided と言いかえています。two weeks は教わる期間で、仕事の期間(B)ではありません。経験(D)は不要と言っています。"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "en": "run behind",
+   "ja": "予定より遅れる"
+  },
+  {
+   "en": "on leave",
+   "ja": "休暇中で"
+  },
+  {
+   "en": "every other month",
+   "ja": "2か月に1回、1か月おきに"
+  },
+  {
+   "en": "show up",
+   "ja": "現れる、(荷物が)届く"
+  },
+  {
+   "en": "take out",
+   "ja": "取り除く、外へ出す"
+  },
+  {
+   "en": "every seat has been taken",
+   "ja": "満席である"
+  },
+  {
+   "en": "head over",
+   "ja": "(そちらへ)向かう"
+  },
+  {
+   "en": "close by",
+   "ja": "すぐ近くで"
+  },
+  {
+   "en": "not take any chances",
+   "ja": "危険を冒さない、念を入れる"
+  },
+  {
+   "en": "as long as",
+   "ja": "〜しさえすれば、〜する限り"
+  }
+ ]
+}
